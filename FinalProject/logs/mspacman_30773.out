@@ -1,0 +1,1114 @@
+==== SLURM job started on gu05.sciclone.wm.edu at Fri Dec  5 09:31:22 AM EST 2025 ====
+Loading miniforge3...
+Initializing conda in this non-interactive shell
+Activating env: data448...
+Changing to project directory...
+PWD after cd: /sciclone/home/mjserena/data448
+Now running MsPacman.py...
+2025-12-05T09:31:40.713
+Python: 3.8.20 | packaged by conda-forge | (default, Sep 30 2024, 17:52:49) 
+[GCC 13.3.0]
+PyTorch: 2.4.1+cu121
+Gymnasium: 1.1.1
+===== SLURM INFO =====
+Slurm Job ID: 30773
+Node: gu05
+Node list: gu05
+Partition: batch
+======================
+CUDA available: True
+GPU: NVIDIA A40
+A.L.E: Arcade Learning Environment (version 0.10.1+unknown)
+[Powered by Stella]
+train_env: Box(0, 255, (4, 84, 84), uint8) Discrete(9)
+2025-12-05T09:31:47.742
+log_pacman.csv created
+Running 1000 Training episodes
+[2025-12-05T09:31:48.413] Episode 0, return: 310.0, steps: 591, avg_loss: None, epsilon: 1.000
+[2025-12-05T09:31:48.722] Episode 1, return: 250.0, steps: 509, avg_loss: None, epsilon: 1.000
+[2025-12-05T09:31:49.157] Episode 2, return: 530.0, steps: 731, avg_loss: None, epsilon: 1.000
+[2025-12-05T09:31:49.391] Episode 3, return: 220.0, steps: 391, avg_loss: None, epsilon: 1.000
+[2025-12-05T09:31:49.684] Episode 4, return: 200.0, steps: 491, avg_loss: None, epsilon: 1.000
+[2025-12-05T09:31:49.926] Episode 5, return: 160.0, steps: 403, avg_loss: None, epsilon: 1.000
+[2025-12-05T09:31:50.234] Episode 6, return: 240.0, steps: 515, avg_loss: None, epsilon: 1.000
+[2025-12-05T09:31:50.455] Episode 7, return: 230.0, steps: 369, avg_loss: None, epsilon: 1.000
+[2025-12-05T09:31:50.780] Episode 8, return: 360.0, steps: 543, avg_loss: None, epsilon: 1.000
+[2025-12-05T09:31:57.468] Episode 9, return: 270.0, steps: 561, avg_loss: 28.786596530451927, epsilon: 0.999
+[2025-12-05T09:31:59.732] Episode 10, return: 250.0, steps: 495, avg_loss: 17.41079838435903, epsilon: 0.995
+[2025-12-05T09:32:01.387] Episode 11, return: 260.0, steps: 511, avg_loss: 12.70732864387175, epsilon: 0.990
+[2025-12-05T09:32:02.908] Episode 12, return: 200.0, steps: 473, avg_loss: 11.204504066206146, epsilon: 0.986
+[2025-12-05T09:32:04.241] Episode 13, return: 160.0, steps: 415, avg_loss: 9.834631783747394, epsilon: 0.982
+[2025-12-05T09:32:05.890] Episode 14, return: 300.0, steps: 511, avg_loss: 8.867017173482406, epsilon: 0.977
+[2025-12-05T09:32:07.685] Episode 15, return: 300.0, steps: 553, avg_loss: 10.248998795531936, epsilon: 0.972
+[2025-12-05T09:32:08.943] Episode 16, return: 200.0, steps: 389, avg_loss: 9.659868455705837, epsilon: 0.969
+[2025-12-05T09:32:10.761] Episode 17, return: 330.0, steps: 563, avg_loss: 8.98197211006843, epsilon: 0.964
+[2025-12-05T09:32:12.338] Episode 18, return: 290.0, steps: 491, avg_loss: 9.378593410077526, epsilon: 0.959
+[2025-12-05T09:32:13.902] Episode 19, return: 270.0, steps: 483, avg_loss: 8.936616040215874, epsilon: 0.955
+[2025-12-05T09:32:15.799] Episode 20, return: 410.0, steps: 583, avg_loss: 9.24502952537199, epsilon: 0.950
+[2025-12-05T09:32:16.889] Episode 21, return: 110.0, steps: 335, avg_loss: 9.005848259682848, epsilon: 0.947
+[2025-12-05T09:32:17.831] Episode 22, return: 100.0, steps: 291, avg_loss: 9.41957377169305, epsilon: 0.944
+[2025-12-05T09:32:19.384] Episode 23, return: 260.0, steps: 477, avg_loss: 9.074914333685808, epsilon: 0.940
+[2025-12-05T09:32:20.945] Episode 24, return: 220.0, steps: 481, avg_loss: 9.172343811665225, epsilon: 0.936
+[2025-12-05T09:32:22.349] Episode 25, return: 200.0, steps: 429, avg_loss: 9.276818140208611, epsilon: 0.932
+[2025-12-05T09:32:23.640] Episode 26, return: 220.0, steps: 399, avg_loss: 9.052589194746453, epsilon: 0.928
+[2025-12-05T09:32:25.144] Episode 27, return: 230.0, steps: 465, avg_loss: 9.114015719148842, epsilon: 0.924
+[2025-12-05T09:32:26.815] Episode 28, return: 170.0, steps: 513, avg_loss: 9.169087482601315, epsilon: 0.919
+[2025-12-05T09:32:28.454] Episode 29, return: 130.0, steps: 503, avg_loss: 9.200257911658253, epsilon: 0.915
+[2025-12-05T09:32:29.934] Episode 30, return: 220.0, steps: 455, avg_loss: 9.000595597644509, epsilon: 0.911
+[2025-12-05T09:32:31.448] Episode 31, return: 210.0, steps: 465, avg_loss: 8.822857931098078, epsilon: 0.907
+[2025-12-05T09:32:33.012] Episode 32, return: 240.0, steps: 479, avg_loss: 8.894818102150506, epsilon: 0.902
+[2025-12-05T09:32:35.305] Episode 33, return: 910.0, steps: 703, avg_loss: 8.9772084865658, epsilon: 0.896
+[2025-12-05T09:32:37.165] Episode 34, return: 440.0, steps: 571, avg_loss: 9.516111056187917, epsilon: 0.891
+[2025-12-05T09:32:38.539] Episode 35, return: 220.0, steps: 421, avg_loss: 9.973586820819676, epsilon: 0.887
+[2025-12-05T09:32:40.273] Episode 36, return: 350.0, steps: 531, avg_loss: 10.546056345745198, epsilon: 0.882
+[2025-12-05T09:32:42.054] Episode 37, return: 280.0, steps: 545, avg_loss: 10.717625388961514, epsilon: 0.877
+[2025-12-05T09:32:43.461] Episode 38, return: 260.0, steps: 429, avg_loss: 11.280783157170532, epsilon: 0.873
+[2025-12-05T09:32:44.865] Episode 39, return: 330.0, steps: 431, avg_loss: 11.640547227051457, epsilon: 0.870
+[2025-12-05T09:32:47.164] Episode 40, return: 510.0, steps: 705, avg_loss: 11.846031996494046, epsilon: 0.863
+[2025-12-05T09:32:48.570] Episode 41, return: 190.0, steps: 433, avg_loss: 12.157514256457773, epsilon: 0.859
+[2025-12-05T09:32:50.053] Episode 42, return: 220.0, steps: 455, avg_loss: 11.979107490237297, epsilon: 0.855
+[2025-12-05T09:32:51.407] Episode 43, return: 220.0, steps: 415, avg_loss: 11.892915334050254, epsilon: 0.851
+[2025-12-05T09:32:53.106] Episode 44, return: 300.0, steps: 517, avg_loss: 12.455297034823559, epsilon: 0.847
+[2025-12-05T09:32:53.980] Episode 45, return: 110.0, steps: 269, avg_loss: 12.77979690332355, epsilon: 0.844
+[2025-12-05T09:32:55.992] Episode 46, return: 310.0, steps: 615, avg_loss: 12.897398375339774, epsilon: 0.839
+[2025-12-05T09:32:58.156] Episode 47, return: 440.0, steps: 661, avg_loss: 13.468588114827517, epsilon: 0.833
+[2025-12-05T09:32:59.609] Episode 48, return: 180.0, steps: 445, avg_loss: 13.429351284712059, epsilon: 0.829
+[2025-12-05T09:33:01.508] Episode 49, return: 400.0, steps: 581, avg_loss: 13.728792649575833, epsilon: 0.824
+[2025-12-05T09:33:03.204] Episode 50, return: 370.0, steps: 519, avg_loss: 13.838383456391156, epsilon: 0.819
+[2025-12-05T09:33:04.624] Episode 51, return: 170.0, steps: 433, avg_loss: 14.528877116933865, epsilon: 0.815
+[2025-12-05T09:33:05.734] Episode 52, return: 210.0, steps: 341, avg_loss: 14.507639396795573, epsilon: 0.812
+[2025-12-05T09:33:07.243] Episode 53, return: 300.0, steps: 459, avg_loss: 14.574958873142943, epsilon: 0.808
+[2025-12-05T09:33:08.697] Episode 54, return: 220.0, steps: 445, avg_loss: 14.396265192580818, epsilon: 0.804
+[2025-12-05T09:33:10.383] Episode 55, return: 270.0, steps: 513, avg_loss: 14.493329483565253, epsilon: 0.799
+[2025-12-05T09:33:12.065] Episode 56, return: 340.0, steps: 515, avg_loss: 14.520303651449234, epsilon: 0.795
+[2025-12-05T09:33:13.769] Episode 57, return: 370.0, steps: 519, avg_loss: 14.494727084132986, epsilon: 0.790
+[2025-12-05T09:33:15.830] Episode 58, return: 430.0, steps: 629, avg_loss: 14.490781830746311, epsilon: 0.784
+[2025-12-05T09:33:17.074] Episode 59, return: 160.0, steps: 379, avg_loss: 14.373722710084397, epsilon: 0.781
+[2025-12-05T09:33:18.660] Episode 60, return: 250.0, steps: 483, avg_loss: 14.21720465479659, epsilon: 0.777
+[2025-12-05T09:33:20.034] Episode 61, return: 180.0, steps: 417, avg_loss: 14.093771742576093, epsilon: 0.773
+[2025-12-05T09:33:21.632] Episode 62, return: 210.0, steps: 483, avg_loss: 14.005956748880935, epsilon: 0.768
+[2025-12-05T09:33:23.357] Episode 63, return: 370.0, steps: 519, avg_loss: 13.950316503394445, epsilon: 0.764
+[2025-12-05T09:33:24.942] Episode 64, return: 400.0, steps: 481, avg_loss: 13.909858763225026, epsilon: 0.759
+[2025-12-05T09:33:26.452] Episode 65, return: 310.0, steps: 461, avg_loss: 14.517627386403042, epsilon: 0.755
+[2025-12-05T09:33:28.296] Episode 66, return: 270.0, steps: 561, avg_loss: 14.36533332228605, epsilon: 0.750
+[2025-12-05T09:33:29.852] Episode 67, return: 220.0, steps: 471, avg_loss: 14.229725242734334, epsilon: 0.746
+[2025-12-05T09:33:31.441] Episode 68, return: 320.0, steps: 481, avg_loss: 14.337905619687325, epsilon: 0.742
+[2025-12-05T09:33:33.299] Episode 69, return: 280.0, steps: 561, avg_loss: 14.545131094192095, epsilon: 0.737
+[2025-12-05T09:33:34.853] Episode 70, return: 220.0, steps: 473, avg_loss: 14.596551099486101, epsilon: 0.732
+[2025-12-05T09:33:36.360] Episode 71, return: 210.0, steps: 455, avg_loss: 14.648801474064541, epsilon: 0.728
+[2025-12-05T09:33:37.936] Episode 72, return: 260.0, steps: 479, avg_loss: 14.564601140498178, epsilon: 0.724
+[2025-12-05T09:33:39.676] Episode 73, return: 320.0, steps: 527, avg_loss: 14.484513782385964, epsilon: 0.719
+[2025-12-05T09:33:41.615] Episode 74, return: 420.0, steps: 585, avg_loss: 14.508007498564574, epsilon: 0.714
+[2025-12-05T09:33:43.147] Episode 75, return: 330.0, steps: 465, avg_loss: 14.399043066348487, epsilon: 0.710
+[2025-12-05T09:33:44.928] Episode 76, return: 380.0, steps: 537, avg_loss: 14.282751653582753, epsilon: 0.705
+[2025-12-05T09:33:47.581] Episode 77, return: 710.0, steps: 803, avg_loss: 14.108263241188299, epsilon: 0.698
+[2025-12-05T09:33:49.125] Episode 78, return: 240.0, steps: 467, avg_loss: 14.022036233849043, epsilon: 0.694
+[2025-12-05T09:33:50.905] Episode 79, return: 300.0, steps: 535, avg_loss: 13.915881518478322, epsilon: 0.689
+[2025-12-05T09:33:51.986] Episode 80, return: 160.0, steps: 327, avg_loss: 13.854019908027475, epsilon: 0.686
+[2025-12-05T09:33:53.935] Episode 81, return: 690.0, steps: 583, avg_loss: 13.819887070688878, epsilon: 0.681
+[2025-12-05T09:33:56.119] Episode 82, return: 400.0, steps: 659, avg_loss: 13.782470347418087, epsilon: 0.675
+[2025-12-05T09:33:58.090] Episode 83, return: 700.0, steps: 595, avg_loss: 13.787140635075682, epsilon: 0.669
+[2025-12-05T09:34:00.192] Episode 84, return: 630.0, steps: 631, avg_loss: 13.791596845046977, epsilon: 0.664
+[2025-12-05T09:34:02.050] Episode 85, return: 320.0, steps: 557, avg_loss: 13.752049181066162, epsilon: 0.659
+[2025-12-05T09:34:03.488] Episode 86, return: 290.0, steps: 429, avg_loss: 13.71567156726204, epsilon: 0.655
+[2025-12-05T09:34:04.652] Episode 87, return: 140.0, steps: 349, avg_loss: 13.696128625951383, epsilon: 0.652
+[2025-12-05T09:34:07.380] Episode 88, return: 420.0, steps: 821, avg_loss: 13.680783647321713, epsilon: 0.644
+[2025-12-05T09:34:10.156] Episode 89, return: 970.0, steps: 831, avg_loss: 13.63185060240978, epsilon: 0.637
+[2025-12-05T09:34:11.971] Episode 90, return: 300.0, steps: 543, avg_loss: 13.717465202289713, epsilon: 0.632
+[2025-12-05T09:34:13.642] Episode 91, return: 420.0, steps: 501, avg_loss: 13.764158982208155, epsilon: 0.627
+[2025-12-05T09:34:15.145] Episode 92, return: 280.0, steps: 453, avg_loss: 13.792683529101675, epsilon: 0.623
+[2025-12-05T09:34:17.979] Episode 93, return: 1240.0, steps: 845, avg_loss: 13.990598016199085, epsilon: 0.616
+[2025-12-05T09:34:21.266] Episode 94, return: 1040.0, steps: 985, avg_loss: 14.54481134715156, epsilon: 0.607
+[2025-12-05T09:34:22.775] Episode 95, return: 270.0, steps: 445, avg_loss: 14.63497568085502, epsilon: 0.603
+[2025-12-05T09:34:24.055] Episode 96, return: 240.0, steps: 383, avg_loss: 14.692470617013171, epsilon: 0.599
+[2025-12-05T09:34:26.666] Episode 97, return: 960.0, steps: 777, avg_loss: 14.948924922175914, epsilon: 0.592
+[2025-12-05T09:34:28.397] Episode 98, return: 310.0, steps: 517, avg_loss: 15.158006342661608, epsilon: 0.588
+[2025-12-05T09:34:29.990] Episode 99, return: 380.0, steps: 473, avg_loss: 15.29198947347154, epsilon: 0.583
+Reinforcement Learning Status:
+	Completed 100 training episodes
+	Average Rewards over all training: 329.20
+	Average Rewards for last 100 episodes: 329.20
+	Average Length  for last 100 episodes: 512.90
+	Average Time per episode (last 100): 1.6132 seconds
+------------------------------------------------------------
+qnet saved with best last-100 avg reward = 329.20
+[2025-12-05T09:34:31.624] Episode 100, return: 330.0, steps: 459, avg_loss: 15.508355015496594, epsilon: 0.579
+[2025-12-05T09:34:34.182] Episode 101, return: 630.0, steps: 759, avg_loss: 15.834609134627504, epsilon: 0.572
+[2025-12-05T09:34:36.682] Episode 102, return: 720.0, steps: 745, avg_loss: 15.982215263631847, epsilon: 0.566
+[2025-12-05T09:34:38.091] Episode 103, return: 250.0, steps: 421, avg_loss: 15.996859341808918, epsilon: 0.562
+[2025-12-05T09:34:39.731] Episode 104, return: 350.0, steps: 487, avg_loss: 16.107220526592712, epsilon: 0.558
+[2025-12-05T09:34:41.300] Episode 105, return: 620.0, steps: 465, avg_loss: 16.36431646497755, epsilon: 0.553
+[2025-12-05T09:34:43.830] Episode 106, return: 1260.0, steps: 753, avg_loss: 16.73051135644624, epsilon: 0.547
+[2025-12-05T09:34:46.019] Episode 107, return: 510.0, steps: 649, avg_loss: 17.16843619218208, epsilon: 0.541
+[2025-12-05T09:34:48.166] Episode 108, return: 840.0, steps: 637, avg_loss: 17.30735677907246, epsilon: 0.535
+[2025-12-05T09:34:50.362] Episode 109, return: 530.0, steps: 651, avg_loss: 17.692323719515443, epsilon: 0.529
+[2025-12-05T09:34:53.950] Episode 110, return: 1180.0, steps: 1055, avg_loss: 18.87117239937429, epsilon: 0.520
+[2025-12-05T09:34:56.294] Episode 111, return: 590.0, steps: 691, avg_loss: 19.2645590766079, epsilon: 0.513
+[2025-12-05T09:34:58.885] Episode 112, return: 1250.0, steps: 765, avg_loss: 19.679308318209852, epsilon: 0.507
+[2025-12-05T09:35:00.461] Episode 113, return: 260.0, steps: 467, avg_loss: 20.051077305121716, epsilon: 0.502
+[2025-12-05T09:35:02.076] Episode 114, return: 270.0, steps: 477, avg_loss: 20.467880505551538, epsilon: 0.498
+[2025-12-05T09:35:04.045] Episode 115, return: 660.0, steps: 579, avg_loss: 21.050632991233588, epsilon: 0.493
+[2025-12-05T09:35:06.066] Episode 116, return: 340.0, steps: 599, avg_loss: 21.296371099592637, epsilon: 0.487
+[2025-12-05T09:35:07.593] Episode 117, return: 390.0, steps: 453, avg_loss: 21.53300312288968, epsilon: 0.483
+[2025-12-05T09:35:09.860] Episode 118, return: 520.0, steps: 667, avg_loss: 21.87159532875025, epsilon: 0.477
+[2025-12-05T09:35:11.987] Episode 119, return: 850.0, steps: 629, avg_loss: 22.156540370079608, epsilon: 0.472
+[2025-12-05T09:35:13.627] Episode 120, return: 340.0, steps: 485, avg_loss: 22.492964809423697, epsilon: 0.467
+[2025-12-05T09:35:15.502] Episode 121, return: 380.0, steps: 553, avg_loss: 22.999418792925514, epsilon: 0.462
+[2025-12-05T09:35:16.833] Episode 122, return: 290.0, steps: 393, avg_loss: 23.22272333187634, epsilon: 0.459
+[2025-12-05T09:35:18.431] Episode 123, return: 350.0, steps: 473, avg_loss: 23.54544091095287, epsilon: 0.455
+[2025-12-05T09:35:20.674] Episode 124, return: 490.0, steps: 659, avg_loss: 23.915644453702555, epsilon: 0.449
+[2025-12-05T09:35:23.225] Episode 125, return: 550.0, steps: 749, avg_loss: 24.370117016306413, epsilon: 0.442
+[2025-12-05T09:35:24.550] Episode 126, return: 350.0, steps: 391, avg_loss: 24.471705107356538, epsilon: 0.438
+[2025-12-05T09:35:26.389] Episode 127, return: 390.0, steps: 537, avg_loss: 24.745484296955095, epsilon: 0.434
+[2025-12-05T09:35:27.917] Episode 128, return: 280.0, steps: 449, avg_loss: 24.94022752370349, epsilon: 0.430
+[2025-12-05T09:35:29.772] Episode 129, return: 430.0, steps: 545, avg_loss: 25.050300888394478, epsilon: 0.425
+[2025-12-05T09:35:31.367] Episode 130, return: 320.0, steps: 467, avg_loss: 25.137508148340192, epsilon: 0.420
+[2025-12-05T09:35:33.529] Episode 131, return: 460.0, steps: 637, avg_loss: 25.341565881632377, epsilon: 0.415
+[2025-12-05T09:35:35.871] Episode 132, return: 450.0, steps: 683, avg_loss: 25.4836441756433, epsilon: 0.409
+[2025-12-05T09:35:37.402] Episode 133, return: 350.0, steps: 449, avg_loss: 25.544649499573964, epsilon: 0.404
+[2025-12-05T09:35:38.899] Episode 134, return: 260.0, steps: 439, avg_loss: 25.576573056376795, epsilon: 0.401
+[2025-12-05T09:35:41.620] Episode 135, return: 720.0, steps: 795, avg_loss: 25.549195408182527, epsilon: 0.393
+[2025-12-05T09:35:42.971] Episode 136, return: 290.0, steps: 395, avg_loss: 25.67988173546546, epsilon: 0.390
+[2025-12-05T09:35:45.023] Episode 137, return: 450.0, steps: 599, avg_loss: 25.68609886770726, epsilon: 0.384
+[2025-12-05T09:35:46.812] Episode 138, return: 460.0, steps: 521, avg_loss: 25.8799879424067, epsilon: 0.380
+[2025-12-05T09:35:47.836] Episode 139, return: 220.0, steps: 297, avg_loss: 25.890667770865406, epsilon: 0.377
+[2025-12-05T09:35:50.384] Episode 140, return: 610.0, steps: 743, avg_loss: 26.198337666824962, epsilon: 0.370
+[2025-12-05T09:35:51.959] Episode 141, return: 350.0, steps: 459, avg_loss: 26.318103886001424, epsilon: 0.366
+[2025-12-05T09:35:53.513] Episode 142, return: 290.0, steps: 449, avg_loss: 26.395492517312682, epsilon: 0.362
+[2025-12-05T09:35:55.033] Episode 143, return: 290.0, steps: 443, avg_loss: 26.41896090546806, epsilon: 0.358
+[2025-12-05T09:35:57.194] Episode 144, return: 1880.0, steps: 631, avg_loss: 26.456708206348885, epsilon: 0.353
+[2025-12-05T09:35:59.034] Episode 145, return: 490.0, steps: 535, avg_loss: 26.745918083487858, epsilon: 0.348
+[2025-12-05T09:36:01.432] Episode 146, return: 860.0, steps: 697, avg_loss: 27.930438973150352, epsilon: 0.341
+[2025-12-05T09:36:02.839] Episode 147, return: 310.0, steps: 409, avg_loss: 27.960145475342333, epsilon: 0.338
+[2025-12-05T09:36:04.833] Episode 148, return: 510.0, steps: 577, avg_loss: 28.44308112898098, epsilon: 0.333
+[2025-12-05T09:36:07.146] Episode 149, return: 460.0, steps: 673, avg_loss: 29.062361278313475, epsilon: 0.327
+[2025-12-05T09:36:09.650] Episode 150, return: 840.0, steps: 727, avg_loss: 29.661599541825886, epsilon: 0.320
+[2025-12-05T09:36:11.338] Episode 151, return: 430.0, steps: 489, avg_loss: 29.886601888176948, epsilon: 0.316
+[2025-12-05T09:36:12.657] Episode 152, return: 230.0, steps: 383, avg_loss: 29.929043259045706, epsilon: 0.312
+[2025-12-05T09:36:15.713] Episode 153, return: 1060.0, steps: 885, avg_loss: 30.289162164625623, epsilon: 0.304
+[2025-12-05T09:36:17.187] Episode 154, return: 350.0, steps: 427, avg_loss: 30.35190667376327, epsilon: 0.300
+[2025-12-05T09:36:19.078] Episode 155, return: 490.0, steps: 549, avg_loss: 30.331483309093777, epsilon: 0.295
+[2025-12-05T09:36:20.393] Episode 156, return: 280.0, steps: 381, avg_loss: 30.44108118726704, epsilon: 0.292
+[2025-12-05T09:36:21.945] Episode 157, return: 330.0, steps: 449, avg_loss: 31.000477365958456, epsilon: 0.288
+[2025-12-05T09:36:23.378] Episode 158, return: 360.0, steps: 411, avg_loss: 31.57586119972377, epsilon: 0.284
+[2025-12-05T09:36:25.857] Episode 159, return: 740.0, steps: 717, avg_loss: 32.11357974657003, epsilon: 0.278
+[2025-12-05T09:36:27.645] Episode 160, return: 500.0, steps: 517, avg_loss: 32.925263626808935, epsilon: 0.273
+[2025-12-05T09:36:29.229] Episode 161, return: 360.0, steps: 457, avg_loss: 33.02974908500967, epsilon: 0.269
+[2025-12-05T09:36:31.393] Episode 162, return: 490.0, steps: 621, avg_loss: 33.21420529079648, epsilon: 0.263
+[2025-12-05T09:36:34.046] Episode 163, return: 850.0, steps: 767, avg_loss: 33.30784176140313, epsilon: 0.257
+[2025-12-05T09:36:36.287] Episode 164, return: 400.0, steps: 645, avg_loss: 34.13083057988624, epsilon: 0.251
+[2025-12-05T09:36:38.352] Episode 165, return: 330.0, steps: 597, avg_loss: 34.964986546244404, epsilon: 0.245
+[2025-12-05T09:36:40.063] Episode 166, return: 390.0, steps: 495, avg_loss: 35.15551617049543, epsilon: 0.241
+[2025-12-05T09:36:42.712] Episode 167, return: 690.0, steps: 759, avg_loss: 35.50477718864518, epsilon: 0.234
+[2025-12-05T09:36:44.103] Episode 168, return: 250.0, steps: 399, avg_loss: 35.815760636847216, epsilon: 0.230
+[2025-12-05T09:36:45.678] Episode 169, return: 350.0, steps: 453, avg_loss: 36.34813891187778, epsilon: 0.226
+[2025-12-05T09:36:46.934] Episode 170, return: 210.0, steps: 361, avg_loss: 36.35086977414492, epsilon: 0.223
+[2025-12-05T09:36:48.620] Episode 171, return: 560.0, steps: 483, avg_loss: 36.58430757323617, epsilon: 0.219
+[2025-12-05T09:36:50.645] Episode 172, return: 750.0, steps: 583, avg_loss: 36.82691824837795, epsilon: 0.214
+[2025-12-05T09:36:52.267] Episode 173, return: 280.0, steps: 461, avg_loss: 37.31000025043987, epsilon: 0.209
+[2025-12-05T09:36:54.471] Episode 174, return: 1130.0, steps: 631, avg_loss: 37.57950568370357, epsilon: 0.204
+[2025-12-05T09:36:56.497] Episode 175, return: 440.0, steps: 583, avg_loss: 38.40841237706297, epsilon: 0.198
+[2025-12-05T09:36:58.959] Episode 176, return: 530.0, steps: 705, avg_loss: 38.74151943233164, epsilon: 0.192
+[2025-12-05T09:37:01.335] Episode 177, return: 400.0, steps: 681, avg_loss: 39.160199736846614, epsilon: 0.186
+[2025-12-05T09:37:03.623] Episode 178, return: 1210.0, steps: 653, avg_loss: 39.396953289671465, epsilon: 0.180
+[2025-12-05T09:37:05.946] Episode 179, return: 500.0, steps: 665, avg_loss: 39.62850301643111, epsilon: 0.174
+[2025-12-05T09:37:08.300] Episode 180, return: 1970.0, steps: 677, avg_loss: 39.95663798591753, epsilon: 0.168
+[2025-12-05T09:37:10.355] Episode 181, return: 720.0, steps: 587, avg_loss: 40.18696386966801, epsilon: 0.163
+[2025-12-05T09:37:13.303] Episode 182, return: 910.0, steps: 841, avg_loss: 40.82965967476142, epsilon: 0.155
+[2025-12-05T09:37:14.795] Episode 183, return: 380.0, steps: 425, avg_loss: 41.21236028641909, epsilon: 0.151
+[2025-12-05T09:37:16.511] Episode 184, return: 400.0, steps: 489, avg_loss: 41.638905222436875, epsilon: 0.147
+[2025-12-05T09:37:18.097] Episode 185, return: 320.0, steps: 453, avg_loss: 41.61347645725387, epsilon: 0.143
+[2025-12-05T09:37:20.229] Episode 186, return: 480.0, steps: 609, avg_loss: 42.38037300734174, epsilon: 0.137
+[2025-12-05T09:37:22.301] Episode 187, return: 540.0, steps: 587, avg_loss: 42.665426266910686, epsilon: 0.132
+[2025-12-05T09:37:24.311] Episode 188, return: 730.0, steps: 575, avg_loss: 43.2763047519593, epsilon: 0.127
+[2025-12-05T09:37:26.585] Episode 189, return: 910.0, steps: 647, avg_loss: 43.90422977739674, epsilon: 0.121
+[2025-12-05T09:37:28.227] Episode 190, return: 480.0, steps: 467, avg_loss: 44.11937619732988, epsilon: 0.117
+[2025-12-05T09:37:29.963] Episode 191, return: 510.0, steps: 495, avg_loss: 44.27709356249036, epsilon: 0.112
+[2025-12-05T09:37:32.134] Episode 192, return: 770.0, steps: 615, avg_loss: 44.334247433736834, epsilon: 0.107
+[2025-12-05T09:37:34.018] Episode 193, return: 560.0, steps: 535, avg_loss: 44.786708216773164, epsilon: 0.102
+[2025-12-05T09:37:35.511] Episode 194, return: 420.0, steps: 425, avg_loss: 44.995895054009736, epsilon: 0.100
+[2025-12-05T09:37:37.200] Episode 195, return: 290.0, steps: 479, avg_loss: 45.12699606521102, epsilon: 0.100
+[2025-12-05T09:37:38.616] Episode 196, return: 350.0, steps: 401, avg_loss: 45.40273028755055, epsilon: 0.100
+[2025-12-05T09:37:40.974] Episode 197, return: 590.0, steps: 671, avg_loss: 45.57973789442881, epsilon: 0.100
+[2025-12-05T09:37:43.843] Episode 198, return: 670.0, steps: 815, avg_loss: 46.15680554609153, epsilon: 0.100
+[2025-12-05T09:37:46.405] Episode 199, return: 640.0, steps: 729, avg_loss: 46.147936702187764, epsilon: 0.100
+Reinforcement Learning Status:
+	Completed 200 training episodes
+	Average Rewards over all training: 437.60
+	Average Rewards for last 100 episodes: 546.00
+	Average Length  for last 100 episodes: 569.96
+	Average Time per episode (last 100): 1.9559 seconds
+------------------------------------------------------------
+qnet saved with best last-100 avg reward = 546.00
+[2025-12-05T09:37:49.296] Episode 200, return: 880.0, steps: 801, avg_loss: 46.54501191918577, epsilon: 0.100
+[2025-12-05T09:37:51.823] Episode 201, return: 1260.0, steps: 719, avg_loss: 47.15242626400223, epsilon: 0.100
+[2025-12-05T09:37:53.501] Episode 202, return: 510.0, steps: 471, avg_loss: 47.142254638098954, epsilon: 0.100
+[2025-12-05T09:37:56.102] Episode 203, return: 580.0, steps: 737, avg_loss: 47.75485348202554, epsilon: 0.100
+[2025-12-05T09:37:57.878] Episode 204, return: 420.0, steps: 507, avg_loss: 48.109823671886474, epsilon: 0.100
+[2025-12-05T09:37:59.630] Episode 205, return: 360.0, steps: 497, avg_loss: 48.43609475436197, epsilon: 0.100
+[2025-12-05T09:38:01.285] Episode 206, return: 470.0, steps: 471, avg_loss: 48.53009484632131, epsilon: 0.100
+[2025-12-05T09:38:02.493] Episode 207, return: 230.0, steps: 343, avg_loss: 48.936715426352364, epsilon: 0.100
+[2025-12-05T09:38:04.191] Episode 208, return: 400.0, steps: 481, avg_loss: 49.15783476452217, epsilon: 0.100
+[2025-12-05T09:38:05.821] Episode 209, return: 430.0, steps: 463, avg_loss: 49.74507804118287, epsilon: 0.100
+[2025-12-05T09:38:07.237] Episode 210, return: 410.0, steps: 403, avg_loss: 49.98486962664115, epsilon: 0.100
+[2025-12-05T09:38:08.846] Episode 211, return: 330.0, steps: 459, avg_loss: 49.98297847307375, epsilon: 0.100
+[2025-12-05T09:38:11.612] Episode 212, return: 1130.0, steps: 787, avg_loss: 50.496282768622905, epsilon: 0.100
+[2025-12-05T09:38:13.455] Episode 213, return: 650.0, steps: 523, avg_loss: 50.589658762410714, epsilon: 0.100
+[2025-12-05T09:38:15.087] Episode 214, return: 370.0, steps: 465, avg_loss: 50.55366381952768, epsilon: 0.100
+[2025-12-05T09:38:16.828] Episode 215, return: 410.0, steps: 495, avg_loss: 50.77421722880563, epsilon: 0.100
+[2025-12-05T09:38:18.411] Episode 216, return: 380.0, steps: 451, avg_loss: 50.78194982784193, epsilon: 0.100
+[2025-12-05T09:38:20.352] Episode 217, return: 620.0, steps: 553, avg_loss: 50.753422386581626, epsilon: 0.100
+[2025-12-05T09:38:22.664] Episode 218, return: 1170.0, steps: 655, avg_loss: 50.97780328659043, epsilon: 0.100
+[2025-12-05T09:38:24.673] Episode 219, return: 480.0, steps: 569, avg_loss: 51.07677211927712, epsilon: 0.100
+[2025-12-05T09:38:26.303] Episode 220, return: 490.0, steps: 465, avg_loss: 51.04033192533382, epsilon: 0.100
+[2025-12-05T09:38:27.796] Episode 221, return: 300.0, steps: 425, avg_loss: 51.08765400116397, epsilon: 0.100
+[2025-12-05T09:38:30.909] Episode 222, return: 1050.0, steps: 887, avg_loss: 51.30038445340321, epsilon: 0.100
+[2025-12-05T09:38:32.839] Episode 223, return: 670.0, steps: 545, avg_loss: 51.31601326339236, epsilon: 0.100
+[2025-12-05T09:38:34.338] Episode 224, return: 370.0, steps: 427, avg_loss: 51.30069967216316, epsilon: 0.100
+[2025-12-05T09:38:35.965] Episode 225, return: 380.0, steps: 461, avg_loss: 51.36633181488353, epsilon: 0.100
+[2025-12-05T09:38:37.161] Episode 226, return: 280.0, steps: 341, avg_loss: 51.32293985734748, epsilon: 0.100
+[2025-12-05T09:38:38.348] Episode 227, return: 250.0, steps: 339, avg_loss: 51.386788466602894, epsilon: 0.100
+[2025-12-05T09:38:39.738] Episode 228, return: 390.0, steps: 397, avg_loss: 51.42197075081554, epsilon: 0.100
+[2025-12-05T09:38:42.241] Episode 229, return: 1710.0, steps: 715, avg_loss: 51.38987692989092, epsilon: 0.100
+[2025-12-05T09:38:43.510] Episode 230, return: 220.0, steps: 361, avg_loss: 51.434041609220536, epsilon: 0.100
+[2025-12-05T09:38:45.767] Episode 231, return: 680.0, steps: 645, avg_loss: 51.539376394159994, epsilon: 0.100
+[2025-12-05T09:38:47.487] Episode 232, return: 420.0, steps: 491, avg_loss: 51.66623806246106, epsilon: 0.100
+[2025-12-05T09:38:50.139] Episode 233, return: 1250.0, steps: 755, avg_loss: 51.95953495682036, epsilon: 0.100
+[2025-12-05T09:38:51.193] Episode 234, return: 140.0, steps: 299, avg_loss: 52.20934174764024, epsilon: 0.100
+[2025-12-05T09:38:53.346] Episode 235, return: 590.0, steps: 609, avg_loss: 52.43930068149274, epsilon: 0.100
+[2025-12-05T09:38:55.578] Episode 236, return: 1190.0, steps: 637, avg_loss: 52.60780651815759, epsilon: 0.100
+[2025-12-05T09:38:58.595] Episode 237, return: 1330.0, steps: 859, avg_loss: 52.937485412050435, epsilon: 0.100
+[2025-12-05T09:39:00.023] Episode 238, return: 360.0, steps: 405, avg_loss: 53.03278668684364, epsilon: 0.100
+[2025-12-05T09:39:01.420] Episode 239, return: 260.0, steps: 397, avg_loss: 53.08927162518278, epsilon: 0.100
+[2025-12-05T09:39:02.770] Episode 240, return: 270.0, steps: 385, avg_loss: 53.188496871289736, epsilon: 0.100
+[2025-12-05T09:39:04.417] Episode 241, return: 490.0, steps: 469, avg_loss: 53.4369034012614, epsilon: 0.100
+[2025-12-05T09:39:05.743] Episode 242, return: 250.0, steps: 377, avg_loss: 53.54101640302918, epsilon: 0.100
+[2025-12-05T09:39:09.218] Episode 243, return: 1640.0, steps: 989, avg_loss: 53.832040920246, epsilon: 0.100
+[2025-12-05T09:39:12.378] Episode 244, return: 970.0, steps: 899, avg_loss: 54.18943080045822, epsilon: 0.100
+[2025-12-05T09:39:13.790] Episode 245, return: 400.0, steps: 403, avg_loss: 54.49906956881137, epsilon: 0.100
+[2025-12-05T09:39:16.573] Episode 246, return: 800.0, steps: 791, avg_loss: 54.72909635036567, epsilon: 0.100
+[2025-12-05T09:39:17.839] Episode 247, return: 230.0, steps: 361, avg_loss: 54.85910895750081, epsilon: 0.100
+[2025-12-05T09:39:19.789] Episode 248, return: 490.0, steps: 553, avg_loss: 55.17975664237457, epsilon: 0.100
+[2025-12-05T09:39:21.412] Episode 249, return: 360.0, steps: 463, avg_loss: 55.23774878509021, epsilon: 0.100
+[2025-12-05T09:39:22.880] Episode 250, return: 370.0, steps: 415, avg_loss: 55.31916301276468, epsilon: 0.100
+[2025-12-05T09:39:24.526] Episode 251, return: 360.0, steps: 471, avg_loss: 55.464092087744355, epsilon: 0.100
+[2025-12-05T09:39:26.056] Episode 252, return: 290.0, steps: 435, avg_loss: 55.71404220800784, epsilon: 0.100
+[2025-12-05T09:39:27.460] Episode 253, return: 220.0, steps: 401, avg_loss: 55.79302760520369, epsilon: 0.100
+[2025-12-05T09:39:29.128] Episode 254, return: 460.0, steps: 477, avg_loss: 55.979274205055226, epsilon: 0.100
+[2025-12-05T09:39:31.503] Episode 255, return: 520.0, steps: 673, avg_loss: 56.220564895090504, epsilon: 0.100
+[2025-12-05T09:39:32.569] Episode 256, return: 180.0, steps: 303, avg_loss: 56.3394584098525, epsilon: 0.100
+[2025-12-05T09:39:35.254] Episode 257, return: 1240.0, steps: 765, avg_loss: 56.52280489585347, epsilon: 0.100
+[2025-12-05T09:39:36.706] Episode 258, return: 370.0, steps: 413, avg_loss: 56.71897161515623, epsilon: 0.100
+[2025-12-05T09:39:38.340] Episode 259, return: 350.0, steps: 467, avg_loss: 56.834093419351206, epsilon: 0.100
+[2025-12-05T09:39:41.828] Episode 260, return: 1240.0, steps: 995, avg_loss: 57.00418558193953, epsilon: 0.100
+[2025-12-05T09:39:43.842] Episode 261, return: 760.0, steps: 575, avg_loss: 57.04271868670139, epsilon: 0.100
+[2025-12-05T09:39:45.492] Episode 262, return: 380.0, steps: 473, avg_loss: 57.257386835300146, epsilon: 0.100
+[2025-12-05T09:39:46.817] Episode 263, return: 370.0, steps: 377, avg_loss: 57.41167689704556, epsilon: 0.100
+[2025-12-05T09:39:48.941] Episode 264, return: 1240.0, steps: 605, avg_loss: 57.66076798109262, epsilon: 0.100
+[2025-12-05T09:39:51.278] Episode 265, return: 930.0, steps: 667, avg_loss: 57.86784000675812, epsilon: 0.100
+[2025-12-05T09:39:53.107] Episode 266, return: 550.0, steps: 519, avg_loss: 58.14443164283909, epsilon: 0.100
+[2025-12-05T09:39:55.277] Episode 267, return: 660.0, steps: 621, avg_loss: 58.39000967770501, epsilon: 0.100
+[2025-12-05T09:39:57.953] Episode 268, return: 770.0, steps: 759, avg_loss: 58.72909421354085, epsilon: 0.100
+[2025-12-05T09:39:59.670] Episode 269, return: 510.0, steps: 491, avg_loss: 58.88968981050349, epsilon: 0.100
+[2025-12-05T09:40:01.427] Episode 270, return: 470.0, steps: 501, avg_loss: 59.021864828007985, epsilon: 0.100
+[2025-12-05T09:40:04.062] Episode 271, return: 2360.0, steps: 753, avg_loss: 59.35463141799926, epsilon: 0.100
+[2025-12-05T09:40:06.017] Episode 272, return: 690.0, steps: 557, avg_loss: 59.512906048126034, epsilon: 0.100
+[2025-12-05T09:40:08.514] Episode 273, return: 810.0, steps: 711, avg_loss: 59.8484043993486, epsilon: 0.100
+[2025-12-05T09:40:10.206] Episode 274, return: 410.0, steps: 485, avg_loss: 60.028012641485006, epsilon: 0.100
+[2025-12-05T09:40:12.272] Episode 275, return: 780.0, steps: 591, avg_loss: 60.383793882982154, epsilon: 0.100
+[2025-12-05T09:40:15.044] Episode 276, return: 890.0, steps: 793, avg_loss: 61.13457436434742, epsilon: 0.100
+[2025-12-05T09:40:16.456] Episode 277, return: 390.0, steps: 401, avg_loss: 61.658725068197995, epsilon: 0.100
+[2025-12-05T09:40:18.919] Episode 278, return: 490.0, steps: 701, avg_loss: 61.89985079034558, epsilon: 0.100
+[2025-12-05T09:40:21.077] Episode 279, return: 640.0, steps: 615, avg_loss: 62.00581886812759, epsilon: 0.100
+[2025-12-05T09:40:22.712] Episode 280, return: 510.0, steps: 459, avg_loss: 62.120262944556366, epsilon: 0.100
+[2025-12-05T09:40:24.447] Episode 281, return: 420.0, steps: 495, avg_loss: 62.42045630468455, epsilon: 0.100
+[2025-12-05T09:40:26.334] Episode 282, return: 620.0, steps: 541, avg_loss: 62.456587084107696, epsilon: 0.100
+[2025-12-05T09:40:27.511] Episode 283, return: 270.0, steps: 335, avg_loss: 62.87508483243317, epsilon: 0.100
+[2025-12-05T09:40:29.139] Episode 284, return: 280.0, steps: 467, avg_loss: 62.917791857917514, epsilon: 0.100
+[2025-12-05T09:40:31.776] Episode 285, return: 800.0, steps: 751, avg_loss: 63.47861278072415, epsilon: 0.100
+[2025-12-05T09:40:33.109] Episode 286, return: 290.0, steps: 381, avg_loss: 63.6616111675236, epsilon: 0.100
+[2025-12-05T09:40:34.675] Episode 287, return: 300.0, steps: 449, avg_loss: 64.12044516914433, epsilon: 0.100
+[2025-12-05T09:40:36.311] Episode 288, return: 380.0, steps: 467, avg_loss: 64.50861932407538, epsilon: 0.100
+[2025-12-05T09:40:38.331] Episode 289, return: 500.0, steps: 575, avg_loss: 64.80687269007807, epsilon: 0.100
+[2025-12-05T09:40:40.604] Episode 290, return: 800.0, steps: 651, avg_loss: 64.97186128067678, epsilon: 0.100
+[2025-12-05T09:40:42.875] Episode 291, return: 580.0, steps: 649, avg_loss: 65.2060735654878, epsilon: 0.100
+[2025-12-05T09:40:44.560] Episode 292, return: 460.0, steps: 479, avg_loss: 65.50930366087287, epsilon: 0.100
+[2025-12-05T09:40:45.850] Episode 293, return: 300.0, steps: 369, avg_loss: 65.50284662576992, epsilon: 0.100
+[2025-12-05T09:40:48.019] Episode 294, return: 440.0, steps: 619, avg_loss: 65.97854888847516, epsilon: 0.100
+[2025-12-05T09:40:50.665] Episode 295, return: 650.0, steps: 757, avg_loss: 66.3329854694906, epsilon: 0.100
+[2025-12-05T09:40:52.255] Episode 296, return: 380.0, steps: 451, avg_loss: 66.3528101659423, epsilon: 0.100
+[2025-12-05T09:40:53.864] Episode 297, return: 350.0, steps: 461, avg_loss: 66.51889423673008, epsilon: 0.100
+[2025-12-05T09:40:56.195] Episode 298, return: 470.0, steps: 667, avg_loss: 66.61293943217049, epsilon: 0.100
+[2025-12-05T09:40:57.908] Episode 299, return: 360.0, steps: 487, avg_loss: 66.80051186853287, epsilon: 0.100
+Reinforcement Learning Status:
+	Completed 300 training episodes
+	Average Rewards over all training: 487.00
+	Average Rewards for last 100 episodes: 585.80
+	Average Length  for last 100 episodes: 545.20
+	Average Time per episode (last 100): 1.9070 seconds
+------------------------------------------------------------
+qnet saved with best last-100 avg reward = 585.80
+[2025-12-05T09:40:59.259] Episode 300, return: 360.0, steps: 365, avg_loss: 66.92635428909043, epsilon: 0.100
+[2025-12-05T09:41:00.797] Episode 301, return: 320.0, steps: 441, avg_loss: 66.95335924111127, epsilon: 0.100
+[2025-12-05T09:41:03.740] Episode 302, return: 770.0, steps: 843, avg_loss: 67.27920326734132, epsilon: 0.100
+[2025-12-05T09:41:06.331] Episode 303, return: 690.0, steps: 741, avg_loss: 67.34989357167417, epsilon: 0.100
+[2025-12-05T09:41:07.857] Episode 304, return: 350.0, steps: 437, avg_loss: 67.46243365130394, epsilon: 0.100
+[2025-12-05T09:41:09.599] Episode 305, return: 460.0, steps: 497, avg_loss: 67.46033314880479, epsilon: 0.100
+[2025-12-05T09:41:12.689] Episode 306, return: 1490.0, steps: 881, avg_loss: 67.74028241301582, epsilon: 0.100
+[2025-12-05T09:41:14.580] Episode 307, return: 540.0, steps: 541, avg_loss: 67.79462102055447, epsilon: 0.100
+[2025-12-05T09:41:17.602] Episode 308, return: 1240.0, steps: 865, avg_loss: 67.75394428123693, epsilon: 0.100
+[2025-12-05T09:41:19.144] Episode 309, return: 430.0, steps: 441, avg_loss: 67.81408368401611, epsilon: 0.100
+[2025-12-05T09:41:21.074] Episode 310, return: 410.0, steps: 553, avg_loss: 67.82666044809658, epsilon: 0.100
+[2025-12-05T09:41:22.466] Episode 311, return: 270.0, steps: 393, avg_loss: 67.82494785442542, epsilon: 0.100
+[2025-12-05T09:41:25.120] Episode 312, return: 1150.0, steps: 761, avg_loss: 67.7769646647033, epsilon: 0.100
+[2025-12-05T09:41:27.276] Episode 313, return: 450.0, steps: 619, avg_loss: 67.87510862890593, epsilon: 0.100
+[2025-12-05T09:41:29.146] Episode 314, return: 470.0, steps: 533, avg_loss: 67.90392031690398, epsilon: 0.100
+[2025-12-05T09:41:30.237] Episode 315, return: 90.0, steps: 311, avg_loss: 67.9395404347741, epsilon: 0.100
+[2025-12-05T09:41:31.666] Episode 316, return: 400.0, steps: 409, avg_loss: 67.94285714710483, epsilon: 0.100
+[2025-12-05T09:41:33.172] Episode 317, return: 430.0, steps: 431, avg_loss: 68.00202698961743, epsilon: 0.100
+[2025-12-05T09:41:36.193] Episode 318, return: 1920.0, steps: 867, avg_loss: 68.02860985115478, epsilon: 0.100
+[2025-12-05T09:41:38.089] Episode 319, return: 620.0, steps: 541, avg_loss: 68.19582675131224, epsilon: 0.100
+[2025-12-05T09:41:39.785] Episode 320, return: 360.0, steps: 483, avg_loss: 68.20541667320275, epsilon: 0.100
+[2025-12-05T09:41:42.187] Episode 321, return: 480.0, steps: 685, avg_loss: 68.17360151742116, epsilon: 0.100
+[2025-12-05T09:41:44.268] Episode 322, return: 840.0, steps: 595, avg_loss: 68.33934057811126, epsilon: 0.100
+[2025-12-05T09:41:46.979] Episode 323, return: 1050.0, steps: 777, avg_loss: 68.47320170571629, epsilon: 0.100
+[2025-12-05T09:41:48.955] Episode 324, return: 510.0, steps: 565, avg_loss: 68.52390543382312, epsilon: 0.100
+[2025-12-05T09:41:50.619] Episode 325, return: 510.0, steps: 477, avg_loss: 68.51332526848951, epsilon: 0.100
+[2025-12-05T09:41:52.230] Episode 326, return: 310.0, steps: 457, avg_loss: 68.51125302101109, epsilon: 0.100
+[2025-12-05T09:41:53.589] Episode 327, return: 350.0, steps: 391, avg_loss: 68.55431283726321, epsilon: 0.100
+[2025-12-05T09:41:55.062] Episode 328, return: 400.0, steps: 423, avg_loss: 68.62438305981321, epsilon: 0.100
+[2025-12-05T09:41:56.215] Episode 329, return: 150.0, steps: 331, avg_loss: 68.69072579293146, epsilon: 0.100
+[2025-12-05T09:41:58.402] Episode 330, return: 500.0, steps: 629, avg_loss: 68.65752373511569, epsilon: 0.100
+[2025-12-05T09:42:01.027] Episode 331, return: 760.0, steps: 751, avg_loss: 68.67521738304778, epsilon: 0.100
+[2025-12-05T09:42:02.902] Episode 332, return: 530.0, steps: 539, avg_loss: 68.71739449977915, epsilon: 0.100
+[2025-12-05T09:42:04.447] Episode 333, return: 430.0, steps: 443, avg_loss: 68.74201309293444, epsilon: 0.100
+[2025-12-05T09:42:06.911] Episode 334, return: 3540.0, steps: 707, avg_loss: 69.7290231815627, epsilon: 0.100
+[2025-12-05T09:42:08.484] Episode 335, return: 430.0, steps: 449, avg_loss: 70.33312375435916, epsilon: 0.100
+[2025-12-05T09:42:10.008] Episode 336, return: 300.0, steps: 437, avg_loss: 71.38220476718516, epsilon: 0.100
+[2025-12-05T09:42:12.908] Episode 337, return: 2320.0, steps: 831, avg_loss: 72.46149796350569, epsilon: 0.100
+[2025-12-05T09:42:14.189] Episode 338, return: 330.0, steps: 367, avg_loss: 72.51039363526966, epsilon: 0.100
+[2025-12-05T09:42:15.338] Episode 339, return: 270.0, steps: 329, avg_loss: 73.13240341435768, epsilon: 0.100
+[2025-12-05T09:42:16.443] Episode 340, return: 210.0, steps: 317, avg_loss: 74.29253566466713, epsilon: 0.100
+[2025-12-05T09:42:17.609] Episode 341, return: 270.0, steps: 333, avg_loss: 74.74379498023937, epsilon: 0.100
+[2025-12-05T09:42:20.548] Episode 342, return: 920.0, steps: 839, avg_loss: 75.3534673001614, epsilon: 0.100
+[2025-12-05T09:42:22.179] Episode 343, return: 370.0, steps: 465, avg_loss: 75.37515704666113, epsilon: 0.100
+[2025-12-05T09:42:23.877] Episode 344, return: 400.0, steps: 489, avg_loss: 76.11029795932804, epsilon: 0.100
+[2025-12-05T09:42:25.479] Episode 345, return: 530.0, steps: 461, avg_loss: 76.32933264702794, epsilon: 0.100
+[2025-12-05T09:42:28.152] Episode 346, return: 1130.0, steps: 767, avg_loss: 76.91294011378237, epsilon: 0.100
+[2025-12-05T09:42:31.676] Episode 347, return: 1250.0, steps: 1009, avg_loss: 80.00571492759755, epsilon: 0.100
+[2025-12-05T09:42:34.277] Episode 348, return: 650.0, steps: 747, avg_loss: 80.67590376796538, epsilon: 0.100
+[2025-12-05T09:42:35.812] Episode 349, return: 400.0, steps: 441, avg_loss: 81.80866005143119, epsilon: 0.100
+[2025-12-05T09:42:37.286] Episode 350, return: 330.0, steps: 421, avg_loss: 81.9681083919613, epsilon: 0.100
+[2025-12-05T09:42:38.578] Episode 351, return: 270.0, steps: 371, avg_loss: 82.09224821889762, epsilon: 0.100
+[2025-12-05T09:42:40.634] Episode 352, return: 580.0, steps: 591, avg_loss: 83.51357993915948, epsilon: 0.100
+[2025-12-05T09:42:41.806] Episode 353, return: 360.0, steps: 337, avg_loss: 83.51641290006279, epsilon: 0.100
+[2025-12-05T09:42:43.393] Episode 354, return: 500.0, steps: 457, avg_loss: 83.6774347303679, epsilon: 0.100
+[2025-12-05T09:42:45.186] Episode 355, return: 490.0, steps: 515, avg_loss: 83.84519339872219, epsilon: 0.100
+[2025-12-05T09:42:47.390] Episode 356, return: 890.0, steps: 633, avg_loss: 85.04683507137436, epsilon: 0.100
+[2025-12-05T09:42:48.993] Episode 357, return: 490.0, steps: 461, avg_loss: 85.23613656872938, epsilon: 0.100
+[2025-12-05T09:42:50.582] Episode 358, return: 410.0, steps: 457, avg_loss: 85.81741596080096, epsilon: 0.100
+[2025-12-05T09:42:53.279] Episode 359, return: 980.0, steps: 771, avg_loss: 86.87007151617902, epsilon: 0.100
+[2025-12-05T09:42:55.335] Episode 360, return: 460.0, steps: 591, avg_loss: 89.1300098388029, epsilon: 0.100
+[2025-12-05T09:42:56.641] Episode 361, return: 350.0, steps: 375, avg_loss: 89.28381328541538, epsilon: 0.100
+[2025-12-05T09:42:58.421] Episode 362, return: 570.0, steps: 509, avg_loss: 90.10474296360859, epsilon: 0.100
+[2025-12-05T09:43:01.010] Episode 363, return: 510.0, steps: 743, avg_loss: 90.61774303346475, epsilon: 0.100
+[2025-12-05T09:43:03.464] Episode 364, return: 590.0, steps: 703, avg_loss: 91.23082848964621, epsilon: 0.100
+[2025-12-05T09:43:05.164] Episode 365, return: 420.0, steps: 485, avg_loss: 91.30347542370147, epsilon: 0.100
+[2025-12-05T09:43:07.147] Episode 366, return: 700.0, steps: 569, avg_loss: 91.60214318875339, epsilon: 0.100
+[2025-12-05T09:43:09.625] Episode 367, return: 780.0, steps: 713, avg_loss: 93.0951891332682, epsilon: 0.100
+[2025-12-05T09:43:12.324] Episode 368, return: 820.0, steps: 775, avg_loss: 94.99376259933864, epsilon: 0.100
+[2025-12-05T09:43:14.849] Episode 369, return: 840.0, steps: 727, avg_loss: 95.01811866672351, epsilon: 0.100
+[2025-12-05T09:43:16.126] Episode 370, return: 250.0, steps: 367, avg_loss: 95.00563081844606, epsilon: 0.100
+[2025-12-05T09:43:18.051] Episode 371, return: 420.0, steps: 553, avg_loss: 95.04418898861756, epsilon: 0.100
+[2025-12-05T09:43:20.140] Episode 372, return: 920.0, steps: 599, avg_loss: 95.1361128242806, epsilon: 0.100
+[2025-12-05T09:43:22.015] Episode 373, return: 530.0, steps: 539, avg_loss: 95.19010735206263, epsilon: 0.100
+[2025-12-05T09:43:23.459] Episode 374, return: 320.0, steps: 411, avg_loss: 95.16222753777505, epsilon: 0.100
+[2025-12-05T09:43:25.196] Episode 375, return: 500.0, steps: 501, avg_loss: 95.15780618911909, epsilon: 0.100
+[2025-12-05T09:43:27.692] Episode 376, return: 740.0, steps: 717, avg_loss: 95.09036425174445, epsilon: 0.100
+[2025-12-05T09:43:30.191] Episode 377, return: 2000.0, steps: 719, avg_loss: 95.02340757660913, epsilon: 0.100
+[2025-12-05T09:43:32.787] Episode 378, return: 420.0, steps: 741, avg_loss: 95.29146355527729, epsilon: 0.100
+[2025-12-05T09:43:34.897] Episode 379, return: 750.0, steps: 607, avg_loss: 95.57520100550293, epsilon: 0.100
+[2025-12-05T09:43:37.240] Episode 380, return: 880.0, steps: 673, avg_loss: 95.69723137741393, epsilon: 0.100
+[2025-12-05T09:43:38.446] Episode 381, return: 260.0, steps: 347, avg_loss: 95.86757290772809, epsilon: 0.100
+[2025-12-05T09:43:40.126] Episode 382, return: 370.0, steps: 483, avg_loss: 96.24798289338167, epsilon: 0.100
+[2025-12-05T09:43:42.186] Episode 383, return: 900.0, steps: 591, avg_loss: 96.33250862577987, epsilon: 0.100
+[2025-12-05T09:43:45.334] Episode 384, return: 1270.0, steps: 907, avg_loss: 96.46598535076116, epsilon: 0.100
+[2025-12-05T09:43:47.839] Episode 385, return: 870.0, steps: 719, avg_loss: 96.45229422698684, epsilon: 0.100
+[2025-12-05T09:43:50.961] Episode 386, return: 1120.0, steps: 897, avg_loss: 96.7230194755066, epsilon: 0.100
+[2025-12-05T09:43:52.579] Episode 387, return: 310.0, steps: 461, avg_loss: 96.98254146488324, epsilon: 0.100
+[2025-12-05T09:43:55.517] Episode 388, return: 1270.0, steps: 841, avg_loss: 97.10800396391605, epsilon: 0.100
+[2025-12-05T09:43:57.235] Episode 389, return: 550.0, steps: 493, avg_loss: 97.31823968687898, epsilon: 0.100
+[2025-12-05T09:43:58.954] Episode 390, return: 430.0, steps: 493, avg_loss: 97.32544315209589, epsilon: 0.100
+[2025-12-05T09:44:00.777] Episode 391, return: 390.0, steps: 521, avg_loss: 97.70511718650603, epsilon: 0.100
+[2025-12-05T09:44:03.111] Episode 392, return: 750.0, steps: 669, avg_loss: 97.9030798248694, epsilon: 0.100
+[2025-12-05T09:44:04.830] Episode 393, return: 330.0, steps: 493, avg_loss: 98.00453519247563, epsilon: 0.100
+[2025-12-05T09:44:07.174] Episode 394, return: 810.0, steps: 673, avg_loss: 98.10637840833539, epsilon: 0.100
+[2025-12-05T09:44:09.267] Episode 395, return: 950.0, steps: 601, avg_loss: 98.45447040539499, epsilon: 0.100
+[2025-12-05T09:44:11.087] Episode 396, return: 640.0, steps: 523, avg_loss: 98.58613563261454, epsilon: 0.100
+[2025-12-05T09:44:13.501] Episode 397, return: 1040.0, steps: 693, avg_loss: 98.76212491791587, epsilon: 0.100
+[2025-12-05T09:44:16.079] Episode 398, return: 560.0, steps: 741, avg_loss: 99.19357681333778, epsilon: 0.100
+[2025-12-05T09:44:18.065] Episode 399, return: 550.0, steps: 569, avg_loss: 99.27299157263155, epsilon: 0.100
+Reinforcement Learning Status:
+	Completed 400 training episodes
+	Average Rewards over all training: 529.75
+	Average Rewards for last 100 episodes: 658.00
+	Average Length  for last 100 episodes: 573.50
+	Average Time per episode (last 100): 1.9934 seconds
+------------------------------------------------------------
+qnet saved with best last-100 avg reward = 658.00
+[2025-12-05T09:44:19.711] Episode 400, return: 340.0, steps: 453, avg_loss: 99.51300204544472, epsilon: 0.100
+[2025-12-05T09:44:21.934] Episode 401, return: 530.0, steps: 641, avg_loss: 99.67678007337145, epsilon: 0.100
+[2025-12-05T09:44:23.170] Episode 402, return: 210.0, steps: 349, avg_loss: 99.82223196637521, epsilon: 0.100
+[2025-12-05T09:44:25.730] Episode 403, return: 1230.0, steps: 737, avg_loss: 100.01627221077108, epsilon: 0.100
+[2025-12-05T09:44:29.679] Episode 404, return: 1190.0, steps: 1133, avg_loss: 100.51875206415431, epsilon: 0.100
+[2025-12-05T09:44:31.821] Episode 405, return: 730.0, steps: 617, avg_loss: 100.73977729271881, epsilon: 0.100
+[2025-12-05T09:44:34.017] Episode 406, return: 1170.0, steps: 631, avg_loss: 101.08597476345332, epsilon: 0.100
+[2025-12-05T09:44:36.639] Episode 407, return: 520.0, steps: 755, avg_loss: 102.12330503132078, epsilon: 0.100
+[2025-12-05T09:44:38.629] Episode 408, return: 670.0, steps: 571, avg_loss: 102.60215485849812, epsilon: 0.100
+[2025-12-05T09:44:41.173] Episode 409, return: 840.0, steps: 731, avg_loss: 102.77410420976649, epsilon: 0.100
+[2025-12-05T09:44:42.708] Episode 410, return: 260.0, steps: 443, avg_loss: 102.8379444313264, epsilon: 0.100
+[2025-12-05T09:44:44.503] Episode 411, return: 610.0, steps: 513, avg_loss: 102.96265229969896, epsilon: 0.100
+[2025-12-05T09:44:47.939] Episode 412, return: 1390.0, steps: 989, avg_loss: 103.05449320202676, epsilon: 0.100
+[2025-12-05T09:44:49.424] Episode 413, return: 390.0, steps: 425, avg_loss: 103.17007854752211, epsilon: 0.100
+[2025-12-05T09:44:51.608] Episode 414, return: 860.0, steps: 629, avg_loss: 103.40860826034367, epsilon: 0.100
+[2025-12-05T09:44:54.003] Episode 415, return: 650.0, steps: 683, avg_loss: 103.43436512407182, epsilon: 0.100
+[2025-12-05T09:44:55.469] Episode 416, return: 350.0, steps: 421, avg_loss: 103.43296133147382, epsilon: 0.100
+[2025-12-05T09:44:56.895] Episode 417, return: 400.0, steps: 405, avg_loss: 103.4366288358158, epsilon: 0.100
+[2025-12-05T09:44:58.762] Episode 418, return: 590.0, steps: 533, avg_loss: 103.58107633092925, epsilon: 0.100
+[2025-12-05T09:45:01.021] Episode 419, return: 700.0, steps: 645, avg_loss: 103.70977693146081, epsilon: 0.100
+[2025-12-05T09:45:02.249] Episode 420, return: 180.0, steps: 351, avg_loss: 103.78188014695361, epsilon: 0.100
+[2025-12-05T09:45:04.010] Episode 421, return: 350.0, steps: 501, avg_loss: 103.72027380928257, epsilon: 0.100
+[2025-12-05T09:45:06.065] Episode 422, return: 580.0, steps: 587, avg_loss: 103.79214615986533, epsilon: 0.100
+[2025-12-05T09:45:08.131] Episode 423, return: 420.0, steps: 593, avg_loss: 103.93488605050808, epsilon: 0.100
+[2025-12-05T09:45:10.403] Episode 424, return: 820.0, steps: 651, avg_loss: 104.02439670930406, epsilon: 0.100
+[2025-12-05T09:45:12.369] Episode 425, return: 480.0, steps: 563, avg_loss: 104.1289877203742, epsilon: 0.100
+[2025-12-05T09:45:14.229] Episode 426, return: 430.0, steps: 535, avg_loss: 104.21463185587298, epsilon: 0.100
+[2025-12-05T09:45:15.497] Episode 427, return: 310.0, steps: 363, avg_loss: 104.3226997495734, epsilon: 0.100
+[2025-12-05T09:45:18.536] Episode 428, return: 810.0, steps: 871, avg_loss: 104.39394101603317, epsilon: 0.100
+[2025-12-05T09:45:21.806] Episode 429, return: 940.0, steps: 939, avg_loss: 104.39758103794583, epsilon: 0.100
+[2025-12-05T09:45:24.523] Episode 430, return: 770.0, steps: 775, avg_loss: 104.37136794381163, epsilon: 0.100
+[2025-12-05T09:45:26.199] Episode 431, return: 300.0, steps: 483, avg_loss: 104.33076000614648, epsilon: 0.100
+[2025-12-05T09:45:29.215] Episode 432, return: 880.0, steps: 869, avg_loss: 104.29334568404354, epsilon: 0.100
+[2025-12-05T09:45:30.742] Episode 433, return: 410.0, steps: 437, avg_loss: 104.30173373604309, epsilon: 0.100
+[2025-12-05T09:45:32.806] Episode 434, return: 590.0, steps: 595, avg_loss: 104.3343866923344, epsilon: 0.100
+[2025-12-05T09:45:35.732] Episode 435, return: 920.0, steps: 837, avg_loss: 104.2733005537718, epsilon: 0.100
+[2025-12-05T09:45:37.567] Episode 436, return: 790.0, steps: 529, avg_loss: 104.2943453984707, epsilon: 0.100
+[2025-12-05T09:45:39.341] Episode 437, return: 360.0, steps: 509, avg_loss: 104.27533196020106, epsilon: 0.100
+[2025-12-05T09:45:41.932] Episode 438, return: 850.0, steps: 743, avg_loss: 104.25080724601705, epsilon: 0.100
+[2025-12-05T09:45:43.618] Episode 439, return: 440.0, steps: 483, avg_loss: 104.20930386273822, epsilon: 0.100
+[2025-12-05T09:45:45.123] Episode 440, return: 300.0, steps: 431, avg_loss: 104.189323856417, epsilon: 0.100
+[2025-12-05T09:45:46.209] Episode 441, return: 120.0, steps: 311, avg_loss: 104.18095389112796, epsilon: 0.100
+[2025-12-05T09:45:47.684] Episode 442, return: 480.0, steps: 423, avg_loss: 104.16250816605397, epsilon: 0.100
+[2025-12-05T09:45:48.831] Episode 443, return: 230.0, steps: 329, avg_loss: 104.14066804212848, epsilon: 0.100
+[2025-12-05T09:45:50.406] Episode 444, return: 300.0, steps: 451, avg_loss: 104.04888745653052, epsilon: 0.100
+[2025-12-05T09:45:53.350] Episode 445, return: 820.0, steps: 839, avg_loss: 103.99728667164374, epsilon: 0.100
+[2025-12-05T09:45:55.117] Episode 446, return: 400.0, steps: 505, avg_loss: 104.00846635864636, epsilon: 0.100
+[2025-12-05T09:45:56.542] Episode 447, return: 390.0, steps: 409, avg_loss: 103.99101572362501, epsilon: 0.100
+[2025-12-05T09:45:58.361] Episode 448, return: 1200.0, steps: 523, avg_loss: 103.93444414865714, epsilon: 0.100
+[2025-12-05T09:45:59.823] Episode 449, return: 270.0, steps: 419, avg_loss: 103.9372626338839, epsilon: 0.100
+[2025-12-05T09:46:01.663] Episode 450, return: 470.0, steps: 529, avg_loss: 103.91289380062808, epsilon: 0.100
+[2025-12-05T09:46:03.344] Episode 451, return: 400.0, steps: 483, avg_loss: 103.92426280163744, epsilon: 0.100
+[2025-12-05T09:46:05.393] Episode 452, return: 410.0, steps: 589, avg_loss: 103.86609468604028, epsilon: 0.100
+[2025-12-05T09:46:06.838] Episode 453, return: 420.0, steps: 415, avg_loss: 103.87864457616016, epsilon: 0.100
+[2025-12-05T09:46:08.719] Episode 454, return: 640.0, steps: 541, avg_loss: 103.82848772062475, epsilon: 0.100
+[2025-12-05T09:46:10.509] Episode 455, return: 300.0, steps: 509, avg_loss: 103.86182317549354, epsilon: 0.100
+[2025-12-05T09:46:11.633] Episode 456, return: 240.0, steps: 323, avg_loss: 103.94335468470705, epsilon: 0.100
+[2025-12-05T09:46:13.488] Episode 457, return: 330.0, steps: 533, avg_loss: 103.90312802754266, epsilon: 0.100
+[2025-12-05T09:46:14.985] Episode 458, return: 390.0, steps: 431, avg_loss: 103.91314883658578, epsilon: 0.100
+[2025-12-05T09:46:18.523] Episode 459, return: 900.0, steps: 1017, avg_loss: 103.86580390526105, epsilon: 0.100
+[2025-12-05T09:46:20.986] Episode 460, return: 1870.0, steps: 707, avg_loss: 103.9062087480676, epsilon: 0.100
+[2025-12-05T09:46:22.409] Episode 461, return: 340.0, steps: 405, avg_loss: 103.98828303289955, epsilon: 0.100
+[2025-12-05T09:46:24.486] Episode 462, return: 590.0, steps: 597, avg_loss: 104.09064839495154, epsilon: 0.100
+[2025-12-05T09:46:26.040] Episode 463, return: 270.0, steps: 445, avg_loss: 104.15352163652268, epsilon: 0.100
+[2025-12-05T09:46:27.989] Episode 464, return: 350.0, steps: 561, avg_loss: 104.37046908345341, epsilon: 0.100
+[2025-12-05T09:46:31.560] Episode 465, return: 1440.0, steps: 1025, avg_loss: 104.36910986546614, epsilon: 0.100
+[2025-12-05T09:46:34.106] Episode 466, return: 780.0, steps: 729, avg_loss: 104.29483959335901, epsilon: 0.100
+[2025-12-05T09:46:36.087] Episode 467, return: 470.0, steps: 569, avg_loss: 104.3796817453649, epsilon: 0.100
+[2025-12-05T09:46:37.304] Episode 468, return: 320.0, steps: 349, avg_loss: 104.3627042752309, epsilon: 0.100
+[2025-12-05T09:46:39.991] Episode 469, return: 1000.0, steps: 773, avg_loss: 104.5105474713305, epsilon: 0.100
+[2025-12-05T09:46:42.574] Episode 470, return: 470.0, steps: 743, avg_loss: 104.85654733330342, epsilon: 0.100
+[2025-12-05T09:46:44.112] Episode 471, return: 290.0, steps: 441, avg_loss: 104.84033596197902, epsilon: 0.100
+[2025-12-05T09:46:47.337] Episode 472, return: 2450.0, steps: 925, avg_loss: 105.03798682045347, epsilon: 0.100
+[2025-12-05T09:46:48.610] Episode 473, return: 360.0, steps: 363, avg_loss: 105.07898092995529, epsilon: 0.100
+[2025-12-05T09:46:50.621] Episode 474, return: 550.0, steps: 575, avg_loss: 105.32026770137529, epsilon: 0.100
+[2025-12-05T09:46:53.046] Episode 475, return: 600.0, steps: 695, avg_loss: 105.51291902459865, epsilon: 0.100
+[2025-12-05T09:46:56.531] Episode 476, return: 1500.0, steps: 1003, avg_loss: 105.75349268785415, epsilon: 0.100
+[2025-12-05T09:46:59.676] Episode 477, return: 1480.0, steps: 905, avg_loss: 106.17214990865361, epsilon: 0.100
+[2025-12-05T09:47:02.168] Episode 478, return: 970.0, steps: 719, avg_loss: 106.27144463031766, epsilon: 0.100
+[2025-12-05T09:47:03.602] Episode 479, return: 480.0, steps: 413, avg_loss: 106.44786831992567, epsilon: 0.100
+[2025-12-05T09:47:05.682] Episode 480, return: 660.0, steps: 599, avg_loss: 106.72813940658786, epsilon: 0.100
+[2025-12-05T09:47:07.884] Episode 481, return: 540.0, steps: 635, avg_loss: 106.94704897919267, epsilon: 0.100
+[2025-12-05T09:47:10.674] Episode 482, return: 1400.0, steps: 803, avg_loss: 107.15707638309088, epsilon: 0.100
+[2025-12-05T09:47:12.425] Episode 483, return: 730.0, steps: 505, avg_loss: 107.21489304978056, epsilon: 0.100
+[2025-12-05T09:47:14.597] Episode 484, return: 450.0, steps: 625, avg_loss: 107.34208691478717, epsilon: 0.100
+[2025-12-05T09:47:17.674] Episode 485, return: 990.0, steps: 881, avg_loss: 107.75430193398306, epsilon: 0.100
+[2025-12-05T09:47:19.000] Episode 486, return: 390.0, steps: 381, avg_loss: 107.76367034086468, epsilon: 0.100
+[2025-12-05T09:47:21.257] Episode 487, return: 550.0, steps: 649, avg_loss: 107.86270423039483, epsilon: 0.100
+[2025-12-05T09:47:22.582] Episode 488, return: 370.0, steps: 377, avg_loss: 107.86590935449217, epsilon: 0.100
+[2025-12-05T09:47:24.853] Episode 489, return: 1070.0, steps: 653, avg_loss: 108.12735460957778, epsilon: 0.100
+[2025-12-05T09:47:26.819] Episode 490, return: 570.0, steps: 565, avg_loss: 108.30344530208939, epsilon: 0.100
+[2025-12-05T09:47:28.490] Episode 491, return: 330.0, steps: 481, avg_loss: 108.58216815950787, epsilon: 0.100
+[2025-12-05T09:47:30.339] Episode 492, return: 460.0, steps: 529, avg_loss: 108.52074259729082, epsilon: 0.100
+[2025-12-05T09:47:31.674] Episode 493, return: 330.0, steps: 385, avg_loss: 108.62917151393292, epsilon: 0.100
+[2025-12-05T09:47:34.095] Episode 494, return: 870.0, steps: 695, avg_loss: 108.70423142566301, epsilon: 0.100
+[2025-12-05T09:47:35.532] Episode 495, return: 320.0, steps: 411, avg_loss: 108.65811327474337, epsilon: 0.100
+[2025-12-05T09:47:37.094] Episode 496, return: 390.0, steps: 449, avg_loss: 108.75037565480592, epsilon: 0.100
+[2025-12-05T09:47:38.684] Episode 497, return: 260.0, steps: 457, avg_loss: 108.84304925991766, epsilon: 0.100
+[2025-12-05T09:47:41.032] Episode 498, return: 570.0, steps: 673, avg_loss: 109.24324171749107, epsilon: 0.100
+[2025-12-05T09:47:43.097] Episode 499, return: 920.0, steps: 593, avg_loss: 109.47168213866924, epsilon: 0.100
+Reinforcement Learning Status:
+	Completed 500 training episodes
+	Average Rewards over all training: 549.84
+	Average Rewards for last 100 episodes: 630.20
+	Average Length  for last 100 episodes: 588.16
+	Average Time per episode (last 100): 2.0420 seconds
+------------------------------------------------------------
+[2025-12-05T09:47:44.718] Episode 500, return: 480.0, steps: 463, avg_loss: 109.55870288031294, epsilon: 0.100
+[2025-12-05T09:47:47.620] Episode 501, return: 1130.0, steps: 835, avg_loss: 109.65021888842455, epsilon: 0.100
+[2025-12-05T09:47:49.596] Episode 502, return: 720.0, steps: 569, avg_loss: 109.8519408589574, epsilon: 0.100
+[2025-12-05T09:47:52.859] Episode 503, return: 1020.0, steps: 935, avg_loss: 110.04810405334501, epsilon: 0.100
+[2025-12-05T09:47:55.969] Episode 504, return: 910.0, steps: 895, avg_loss: 110.15122119130584, epsilon: 0.100
+[2025-12-05T09:47:57.400] Episode 505, return: 260.0, steps: 413, avg_loss: 110.16637409053227, epsilon: 0.100
+[2025-12-05T09:48:00.569] Episode 506, return: 1280.0, steps: 909, avg_loss: 110.17785058674511, epsilon: 0.100
+[2025-12-05T09:48:01.989] Episode 507, return: 300.0, steps: 409, avg_loss: 110.21224703762022, epsilon: 0.100
+[2025-12-05T09:48:04.965] Episode 508, return: 1190.0, steps: 857, avg_loss: 110.25057367898947, epsilon: 0.100
+[2025-12-05T09:48:06.663] Episode 509, return: 510.0, steps: 489, avg_loss: 110.29590085768672, epsilon: 0.100
+[2025-12-05T09:48:08.924] Episode 510, return: 600.0, steps: 649, avg_loss: 110.30348543512159, epsilon: 0.100
+[2025-12-05T09:48:11.265] Episode 511, return: 570.0, steps: 671, avg_loss: 110.31805440475249, epsilon: 0.100
+[2025-12-05T09:48:13.807] Episode 512, return: 960.0, steps: 727, avg_loss: 110.29399730913906, epsilon: 0.100
+[2025-12-05T09:48:15.917] Episode 513, return: 630.0, steps: 605, avg_loss: 110.36859199849216, epsilon: 0.100
+[2025-12-05T09:48:18.233] Episode 514, return: 520.0, steps: 665, avg_loss: 110.41218885206736, epsilon: 0.100
+[2025-12-05T09:48:20.745] Episode 515, return: 640.0, steps: 721, avg_loss: 110.38861842872154, epsilon: 0.100
+[2025-12-05T09:48:21.997] Episode 516, return: 250.0, steps: 359, avg_loss: 110.38446167555682, epsilon: 0.100
+[2025-12-05T09:48:24.368] Episode 517, return: 700.0, steps: 677, avg_loss: 110.32123307456155, epsilon: 0.100
+[2025-12-05T09:48:27.086] Episode 518, return: 570.0, steps: 779, avg_loss: 110.25754533341569, epsilon: 0.100
+[2025-12-05T09:48:28.666] Episode 519, return: 370.0, steps: 455, avg_loss: 110.22382668055614, epsilon: 0.100
+[2025-12-05T09:48:30.268] Episode 520, return: 380.0, steps: 459, avg_loss: 110.27468634419618, epsilon: 0.100
+[2025-12-05T09:48:31.902] Episode 521, return: 270.0, steps: 469, avg_loss: 110.26343671995892, epsilon: 0.100
+[2025-12-05T09:48:33.764] Episode 522, return: 500.0, steps: 537, avg_loss: 110.26243843076647, epsilon: 0.100
+[2025-12-05T09:48:34.873] Episode 523, return: 260.0, steps: 319, avg_loss: 110.29650467349552, epsilon: 0.100
+[2025-12-05T09:48:36.635] Episode 524, return: 530.0, steps: 507, avg_loss: 110.25435302016264, epsilon: 0.100
+[2025-12-05T09:48:38.012] Episode 525, return: 350.0, steps: 397, avg_loss: 110.24461266212157, epsilon: 0.100
+[2025-12-05T09:48:39.910] Episode 526, return: 610.0, steps: 543, avg_loss: 110.25493196095299, epsilon: 0.100
+[2025-12-05T09:48:41.321] Episode 527, return: 390.0, steps: 407, avg_loss: 110.2522710419796, epsilon: 0.100
+[2025-12-05T09:48:43.065] Episode 528, return: 500.0, steps: 503, avg_loss: 110.1924353639642, epsilon: 0.100
+[2025-12-05T09:48:44.650] Episode 529, return: 480.0, steps: 457, avg_loss: 110.1838226679081, epsilon: 0.100
+[2025-12-05T09:48:47.215] Episode 530, return: 1160.0, steps: 737, avg_loss: 110.192577739997, epsilon: 0.100
+[2025-12-05T09:48:49.180] Episode 531, return: 590.0, steps: 565, avg_loss: 110.15644884590398, epsilon: 0.100
+[2025-12-05T09:48:51.479] Episode 532, return: 1440.0, steps: 663, avg_loss: 110.14824367055607, epsilon: 0.100
+[2025-12-05T09:48:52.844] Episode 533, return: 190.0, steps: 389, avg_loss: 110.1693367771137, epsilon: 0.100
+[2025-12-05T09:48:54.446] Episode 534, return: 390.0, steps: 461, avg_loss: 110.20721878243633, epsilon: 0.100
+[2025-12-05T09:48:56.128] Episode 535, return: 430.0, steps: 485, avg_loss: 110.2015408137886, epsilon: 0.100
+[2025-12-05T09:48:57.667] Episode 536, return: 460.0, steps: 443, avg_loss: 110.18142592088495, epsilon: 0.100
+[2025-12-05T09:48:59.804] Episode 537, return: 680.0, steps: 615, avg_loss: 110.21124379910651, epsilon: 0.100
+[2025-12-05T09:49:01.518] Episode 538, return: 380.0, steps: 493, avg_loss: 110.21562828460011, epsilon: 0.100
+[2025-12-05T09:49:03.870] Episode 539, return: 560.0, steps: 679, avg_loss: 110.19148526757733, epsilon: 0.100
+[2025-12-05T09:49:05.929] Episode 540, return: 600.0, steps: 591, avg_loss: 110.20161282360579, epsilon: 0.100
+[2025-12-05T09:49:07.750] Episode 541, return: 660.0, steps: 521, avg_loss: 110.21495291559671, epsilon: 0.100
+[2025-12-05T09:49:09.936] Episode 542, return: 590.0, steps: 629, avg_loss: 110.22164720327778, epsilon: 0.100
+[2025-12-05T09:49:11.502] Episode 543, return: 360.0, steps: 449, avg_loss: 110.22553334788958, epsilon: 0.100
+[2025-12-05T09:49:13.507] Episode 544, return: 570.0, steps: 577, avg_loss: 110.20502152685815, epsilon: 0.100
+[2025-12-05T09:49:16.249] Episode 545, return: 750.0, steps: 787, avg_loss: 110.13833457200943, epsilon: 0.100
+[2025-12-05T09:49:18.217] Episode 546, return: 1120.0, steps: 567, avg_loss: 110.13697931105847, epsilon: 0.100
+[2025-12-05T09:49:20.044] Episode 547, return: 560.0, steps: 525, avg_loss: 110.15381070880532, epsilon: 0.100
+[2025-12-05T09:49:22.482] Episode 548, return: 670.0, steps: 697, avg_loss: 110.14489182933819, epsilon: 0.100
+[2025-12-05T09:49:24.877] Episode 549, return: 710.0, steps: 685, avg_loss: 110.08997723648581, epsilon: 0.100
+[2025-12-05T09:49:28.128] Episode 550, return: 690.0, steps: 935, avg_loss: 109.98349041843821, epsilon: 0.100
+[2025-12-05T09:49:30.723] Episode 551, return: 530.0, steps: 743, avg_loss: 109.93692575962824, epsilon: 0.100
+[2025-12-05T09:49:33.296] Episode 552, return: 700.0, steps: 739, avg_loss: 109.90403346380472, epsilon: 0.100
+[2025-12-05T09:49:35.292] Episode 553, return: 510.0, steps: 573, avg_loss: 109.88040161958591, epsilon: 0.100
+[2025-12-05T09:49:37.810] Episode 554, return: 1100.0, steps: 723, avg_loss: 109.92575119613672, epsilon: 0.100
+[2025-12-05T09:49:40.495] Episode 555, return: 1440.0, steps: 771, avg_loss: 110.01584626021626, epsilon: 0.100
+[2025-12-05T09:49:43.224] Episode 556, return: 660.0, steps: 785, avg_loss: 109.9668971814727, epsilon: 0.100
+[2025-12-05T09:49:45.915] Episode 557, return: 2130.0, steps: 775, avg_loss: 109.9723860536728, epsilon: 0.100
+[2025-12-05T09:49:48.116] Episode 558, return: 520.0, steps: 633, avg_loss: 110.01119128709391, epsilon: 0.100
+[2025-12-05T09:49:50.238] Episode 559, return: 640.0, steps: 609, avg_loss: 110.25444336355883, epsilon: 0.100
+[2025-12-05T09:49:54.425] Episode 560, return: 1860.0, steps: 1201, avg_loss: 110.49055655440176, epsilon: 0.100
+[2025-12-05T09:49:57.104] Episode 561, return: 950.0, steps: 769, avg_loss: 110.5651718575667, epsilon: 0.100
+[2025-12-05T09:49:59.501] Episode 562, return: 1500.0, steps: 689, avg_loss: 110.6184189843241, epsilon: 0.100
+[2025-12-05T09:50:01.787] Episode 563, return: 440.0, steps: 653, avg_loss: 110.87075595673403, epsilon: 0.100
+[2025-12-05T09:50:04.178] Episode 564, return: 1380.0, steps: 685, avg_loss: 111.02612273635899, epsilon: 0.100
+[2025-12-05T09:50:06.867] Episode 565, return: 920.0, steps: 771, avg_loss: 111.02356387920024, epsilon: 0.100
+[2025-12-05T09:50:10.482] Episode 566, return: 1110.0, steps: 1037, avg_loss: 111.32934979623367, epsilon: 0.100
+[2025-12-05T09:50:11.967] Episode 567, return: 450.0, steps: 425, avg_loss: 111.37769769824239, epsilon: 0.100
+[2025-12-05T09:50:15.136] Episode 568, return: 1180.0, steps: 911, avg_loss: 111.62644673805217, epsilon: 0.100
+[2025-12-05T09:50:17.333] Episode 569, return: 330.0, steps: 633, avg_loss: 111.77867069851187, epsilon: 0.100
+[2025-12-05T09:50:19.846] Episode 570, return: 1040.0, steps: 721, avg_loss: 111.9990859431901, epsilon: 0.100
+[2025-12-05T09:50:22.384] Episode 571, return: 490.0, steps: 725, avg_loss: 112.1603541873503, epsilon: 0.100
+[2025-12-05T09:50:24.340] Episode 572, return: 540.0, steps: 563, avg_loss: 112.30384194449661, epsilon: 0.100
+[2025-12-05T09:50:25.939] Episode 573, return: 370.0, steps: 461, avg_loss: 112.27375745549685, epsilon: 0.100
+[2025-12-05T09:50:28.252] Episode 574, return: 1040.0, steps: 665, avg_loss: 112.3206655386272, epsilon: 0.100
+[2025-12-05T09:50:29.801] Episode 575, return: 360.0, steps: 445, avg_loss: 112.50624180310515, epsilon: 0.100
+[2025-12-05T09:50:32.022] Episode 576, return: 690.0, steps: 633, avg_loss: 112.53777520149899, epsilon: 0.100
+[2025-12-05T09:50:33.250] Episode 577, return: 340.0, steps: 353, avg_loss: 112.56422965858253, epsilon: 0.100
+[2025-12-05T09:50:35.270] Episode 578, return: 470.0, steps: 581, avg_loss: 112.75607418104228, epsilon: 0.100
+[2025-12-05T09:50:39.058] Episode 579, return: 970.0, steps: 1089, avg_loss: 112.87767638463173, epsilon: 0.100
+[2025-12-05T09:50:40.531] Episode 580, return: 340.0, steps: 423, avg_loss: 112.84926676704585, epsilon: 0.100
+[2025-12-05T09:50:42.407] Episode 581, return: 530.0, steps: 539, avg_loss: 112.93223489150822, epsilon: 0.100
+[2025-12-05T09:50:43.910] Episode 582, return: 330.0, steps: 431, avg_loss: 113.10189053552118, epsilon: 0.100
+[2025-12-05T09:50:46.457] Episode 583, return: 840.0, steps: 731, avg_loss: 113.21776927210342, epsilon: 0.100
+[2025-12-05T09:50:47.711] Episode 584, return: 250.0, steps: 359, avg_loss: 113.24157778723969, epsilon: 0.100
+[2025-12-05T09:50:49.189] Episode 585, return: 400.0, steps: 425, avg_loss: 113.29082673221639, epsilon: 0.100
+[2025-12-05T09:50:50.632] Episode 586, return: 330.0, steps: 415, avg_loss: 113.36952411917483, epsilon: 0.100
+[2025-12-05T09:50:52.959] Episode 587, return: 630.0, steps: 661, avg_loss: 113.45836470660109, epsilon: 0.100
+[2025-12-05T09:50:54.837] Episode 588, return: 540.0, steps: 539, avg_loss: 113.56305694296017, epsilon: 0.100
+[2025-12-05T09:50:58.026] Episode 589, return: 1640.0, steps: 913, avg_loss: 113.5851928026093, epsilon: 0.100
+[2025-12-05T09:50:59.928] Episode 590, return: 620.0, steps: 543, avg_loss: 113.6090920662723, epsilon: 0.100
+[2025-12-05T09:51:02.491] Episode 591, return: 850.0, steps: 733, avg_loss: 113.66512679010208, epsilon: 0.100
+[2025-12-05T09:51:03.879] Episode 592, return: 470.0, steps: 399, avg_loss: 113.70890306034497, epsilon: 0.100
+[2025-12-05T09:51:06.172] Episode 593, return: 1080.0, steps: 659, avg_loss: 113.76381921192349, epsilon: 0.100
+[2025-12-05T09:51:08.818] Episode 594, return: 1430.0, steps: 759, avg_loss: 113.8215176128444, epsilon: 0.100
+[2025-12-05T09:51:10.339] Episode 595, return: 260.0, steps: 437, avg_loss: 113.85963795511253, epsilon: 0.100
+[2025-12-05T09:51:13.277] Episode 596, return: 1090.0, steps: 839, avg_loss: 113.88977093631152, epsilon: 0.100
+[2025-12-05T09:51:15.425] Episode 597, return: 590.0, steps: 617, avg_loss: 113.83672227203161, epsilon: 0.100
+[2025-12-05T09:51:17.203] Episode 598, return: 350.0, steps: 511, avg_loss: 113.8128226487538, epsilon: 0.100
+[2025-12-05T09:51:18.855] Episode 599, return: 450.0, steps: 477, avg_loss: 113.77894520391702, epsilon: 0.100
+Reinforcement Learning Status:
+	Completed 600 training episodes
+	Average Rewards over all training: 573.40
+	Average Rewards for last 100 episodes: 691.20
+	Average Length  for last 100 episodes: 619.44
+	Average Time per episode (last 100): 2.1502 seconds
+------------------------------------------------------------
+qnet saved with best last-100 avg reward = 691.20
+[2025-12-05T09:51:20.615] Episode 600, return: 300.0, steps: 487, avg_loss: 113.75903335874143, epsilon: 0.100
+[2025-12-05T09:51:22.232] Episode 601, return: 450.0, steps: 459, avg_loss: 113.78733271867033, epsilon: 0.100
+[2025-12-05T09:51:23.439] Episode 602, return: 300.0, steps: 347, avg_loss: 113.81984549220135, epsilon: 0.100
+[2025-12-05T09:51:25.135] Episode 603, return: 370.0, steps: 487, avg_loss: 113.79738709760814, epsilon: 0.100
+[2025-12-05T09:51:26.972] Episode 604, return: 430.0, steps: 529, avg_loss: 113.83817336639277, epsilon: 0.100
+[2025-12-05T09:51:28.298] Episode 605, return: 280.0, steps: 377, avg_loss: 113.85706955543351, epsilon: 0.100
+[2025-12-05T09:51:29.875] Episode 606, return: 480.0, steps: 455, avg_loss: 113.81059168726141, epsilon: 0.100
+[2025-12-05T09:51:31.801] Episode 607, return: 440.0, steps: 551, avg_loss: 113.85369297756249, epsilon: 0.100
+[2025-12-05T09:51:33.307] Episode 608, return: 220.0, steps: 433, avg_loss: 113.8493237354454, epsilon: 0.100
+[2025-12-05T09:51:35.049] Episode 609, return: 510.0, steps: 501, avg_loss: 113.87919777555476, epsilon: 0.100
+[2025-12-05T09:51:38.047] Episode 610, return: 720.0, steps: 861, avg_loss: 113.83383299568325, epsilon: 0.100
+[2025-12-05T09:51:40.530] Episode 611, return: 900.0, steps: 713, avg_loss: 113.80069931477898, epsilon: 0.100
+[2025-12-05T09:51:41.958] Episode 612, return: 440.0, steps: 409, avg_loss: 113.80578987775385, epsilon: 0.100
+[2025-12-05T09:51:43.725] Episode 613, return: 390.0, steps: 507, avg_loss: 113.80505851019424, epsilon: 0.100
+[2025-12-05T09:51:45.714] Episode 614, return: 430.0, steps: 573, avg_loss: 113.8052068496975, epsilon: 0.100
+[2025-12-05T09:51:46.815] Episode 615, return: 250.0, steps: 315, avg_loss: 113.81922153246956, epsilon: 0.100
+[2025-12-05T09:51:49.829] Episode 616, return: 1260.0, steps: 865, avg_loss: 113.82856364464014, epsilon: 0.100
+[2025-12-05T09:51:51.315] Episode 617, return: 440.0, steps: 427, avg_loss: 113.82205633059313, epsilon: 0.100
+[2025-12-05T09:51:53.357] Episode 618, return: 540.0, steps: 585, avg_loss: 113.86288107520203, epsilon: 0.100
+[2025-12-05T09:51:56.490] Episode 619, return: 1690.0, steps: 897, avg_loss: 113.9336555559925, epsilon: 0.100
+[2025-12-05T09:51:58.588] Episode 620, return: 640.0, steps: 605, avg_loss: 114.02949520604987, epsilon: 0.100
+[2025-12-05T09:52:00.480] Episode 621, return: 400.0, steps: 547, avg_loss: 114.02057356505671, epsilon: 0.100
+[2025-12-05T09:52:02.479] Episode 622, return: 510.0, steps: 575, avg_loss: 114.09620104788856, epsilon: 0.100
+[2025-12-05T09:52:04.850] Episode 623, return: 700.0, steps: 683, avg_loss: 114.118981028668, epsilon: 0.100
+[2025-12-05T09:52:06.265] Episode 624, return: 260.0, steps: 407, avg_loss: 114.15286585965302, epsilon: 0.100
+[2025-12-05T09:52:09.031] Episode 625, return: 850.0, steps: 797, avg_loss: 114.1972696906808, epsilon: 0.100
+[2025-12-05T09:52:11.702] Episode 626, return: 950.0, steps: 767, avg_loss: 114.26095929182085, epsilon: 0.100
+[2025-12-05T09:52:13.180] Episode 627, return: 410.0, steps: 425, avg_loss: 114.24956516770561, epsilon: 0.100
+[2025-12-05T09:52:16.546] Episode 628, return: 1100.0, steps: 967, avg_loss: 114.25835978372048, epsilon: 0.100
+[2025-12-05T09:52:18.405] Episode 629, return: 420.0, steps: 533, avg_loss: 114.25514991784553, epsilon: 0.100
+[2025-12-05T09:52:19.553] Episode 630, return: 250.0, steps: 331, avg_loss: 114.23217244159927, epsilon: 0.100
+[2025-12-05T09:52:21.332] Episode 631, return: 330.0, steps: 511, avg_loss: 114.23394265378141, epsilon: 0.100
+[2025-12-05T09:52:22.930] Episode 632, return: 410.0, steps: 455, avg_loss: 114.18068033316999, epsilon: 0.100
+[2025-12-05T09:52:24.290] Episode 633, return: 280.0, steps: 389, avg_loss: 114.17508015890041, epsilon: 0.100
+[2025-12-05T09:52:26.653] Episode 634, return: 880.0, steps: 679, avg_loss: 114.20203489923789, epsilon: 0.100
+[2025-12-05T09:52:28.049] Episode 635, return: 340.0, steps: 401, avg_loss: 114.1742437711869, epsilon: 0.100
+[2025-12-05T09:52:30.836] Episode 636, return: 1000.0, steps: 799, avg_loss: 114.16629406056967, epsilon: 0.100
+[2025-12-05T09:52:33.046] Episode 637, return: 420.0, steps: 633, avg_loss: 114.1905662585684, epsilon: 0.100
+[2025-12-05T09:52:34.961] Episode 638, return: 640.0, steps: 549, avg_loss: 114.23502921130269, epsilon: 0.100
+[2025-12-05T09:52:36.594] Episode 639, return: 440.0, steps: 469, avg_loss: 114.24379166845442, epsilon: 0.100
+[2025-12-05T09:52:38.125] Episode 640, return: 260.0, steps: 439, avg_loss: 114.24847788843643, epsilon: 0.100
+[2025-12-05T09:52:39.417] Episode 641, return: 250.0, steps: 371, avg_loss: 114.28136120115137, epsilon: 0.100
+[2025-12-05T09:52:40.919] Episode 642, return: 390.0, steps: 433, avg_loss: 114.28612559421296, epsilon: 0.100
+[2025-12-05T09:52:42.472] Episode 643, return: 270.0, steps: 445, avg_loss: 114.31188413658627, epsilon: 0.100
+[2025-12-05T09:52:45.812] Episode 644, return: 1220.0, steps: 961, avg_loss: 114.32328956725837, epsilon: 0.100
+[2025-12-05T09:52:48.388] Episode 645, return: 780.0, steps: 743, avg_loss: 114.27652298712346, epsilon: 0.100
+[2025-12-05T09:52:51.640] Episode 646, return: 1670.0, steps: 933, avg_loss: 114.29514302422692, epsilon: 0.100
+[2025-12-05T09:52:53.215] Episode 647, return: 390.0, steps: 449, avg_loss: 114.28257396852175, epsilon: 0.100
+[2025-12-05T09:52:55.494] Episode 648, return: 530.0, steps: 657, avg_loss: 114.33824183702644, epsilon: 0.100
+[2025-12-05T09:52:57.060] Episode 649, return: 500.0, steps: 449, avg_loss: 114.35853069002167, epsilon: 0.100
+[2025-12-05T09:52:59.099] Episode 650, return: 760.0, steps: 587, avg_loss: 114.28411964274706, epsilon: 0.100
+[2025-12-05T09:53:01.673] Episode 651, return: 740.0, steps: 741, avg_loss: 114.31113777868659, epsilon: 0.100
+[2025-12-05T09:53:03.558] Episode 652, return: 410.0, steps: 543, avg_loss: 114.35307549587242, epsilon: 0.100
+[2025-12-05T09:53:05.134] Episode 653, return: 320.0, steps: 451, avg_loss: 114.36245220920237, epsilon: 0.100
+[2025-12-05T09:53:06.755] Episode 654, return: 290.0, steps: 465, avg_loss: 114.39399913763968, epsilon: 0.100
+[2025-12-05T09:53:08.371] Episode 655, return: 390.0, steps: 465, avg_loss: 114.38265185253351, epsilon: 0.100
+[2025-12-05T09:53:09.645] Episode 656, return: 400.0, steps: 367, avg_loss: 114.4108428692994, epsilon: 0.100
+[2025-12-05T09:53:13.444] Episode 657, return: 1580.0, steps: 1095, avg_loss: 114.45234958369602, epsilon: 0.100
+[2025-12-05T09:53:15.103] Episode 658, return: 510.0, steps: 477, avg_loss: 114.44661765513261, epsilon: 0.100
+[2025-12-05T09:53:16.652] Episode 659, return: 480.0, steps: 445, avg_loss: 114.43654623422752, epsilon: 0.100
+[2025-12-05T09:53:19.332] Episode 660, return: 960.0, steps: 767, avg_loss: 114.41414794046013, epsilon: 0.100
+[2025-12-05T09:53:21.499] Episode 661, return: 370.0, steps: 625, avg_loss: 114.45482130939605, epsilon: 0.100
+[2025-12-05T09:53:24.823] Episode 662, return: 860.0, steps: 949, avg_loss: 114.37437139017341, epsilon: 0.100
+[2025-12-05T09:53:26.325] Episode 663, return: 320.0, steps: 431, avg_loss: 114.34379155084198, epsilon: 0.100
+[2025-12-05T09:53:28.442] Episode 664, return: 580.0, steps: 605, avg_loss: 114.36587399174118, epsilon: 0.100
+[2025-12-05T09:53:30.746] Episode 665, return: 590.0, steps: 661, avg_loss: 114.39406673424051, epsilon: 0.100
+[2025-12-05T09:53:32.700] Episode 666, return: 570.0, steps: 561, avg_loss: 114.39822781782301, epsilon: 0.100
+[2025-12-05T09:53:35.876] Episode 667, return: 640.0, steps: 915, avg_loss: 114.39399775653389, epsilon: 0.100
+[2025-12-05T09:53:38.276] Episode 668, return: 810.0, steps: 691, avg_loss: 114.36629604526657, epsilon: 0.100
+[2025-12-05T09:53:39.808] Episode 669, return: 140.0, steps: 441, avg_loss: 114.37003484909776, epsilon: 0.100
+[2025-12-05T09:53:41.701] Episode 670, return: 530.0, steps: 545, avg_loss: 114.36399576825937, epsilon: 0.100
+[2025-12-05T09:53:43.475] Episode 671, return: 330.0, steps: 509, avg_loss: 114.34792111198051, epsilon: 0.100
+[2025-12-05T09:53:45.125] Episode 672, return: 400.0, steps: 475, avg_loss: 114.33854099170489, epsilon: 0.100
+[2025-12-05T09:53:47.546] Episode 673, return: 690.0, steps: 695, avg_loss: 114.35639368589845, epsilon: 0.100
+[2025-12-05T09:53:50.153] Episode 674, return: 1150.0, steps: 753, avg_loss: 114.38409697308869, epsilon: 0.100
+[2025-12-05T09:53:51.934] Episode 675, return: 520.0, steps: 511, avg_loss: 114.40577661068598, epsilon: 0.100
+[2025-12-05T09:53:53.424] Episode 676, return: 380.0, steps: 425, avg_loss: 114.4168142809985, epsilon: 0.100
+[2025-12-05T09:53:54.888] Episode 677, return: 260.0, steps: 421, avg_loss: 114.50817873956235, epsilon: 0.100
+[2025-12-05T09:53:56.532] Episode 678, return: 350.0, steps: 473, avg_loss: 114.53845784076647, epsilon: 0.100
+[2025-12-05T09:53:57.929] Episode 679, return: 260.0, steps: 401, avg_loss: 114.54653849409013, epsilon: 0.100
+[2025-12-05T09:54:00.246] Episode 680, return: 580.0, steps: 665, avg_loss: 114.52865197761021, epsilon: 0.100
+[2025-12-05T09:54:02.500] Episode 681, return: 690.0, steps: 649, avg_loss: 114.57857261170217, epsilon: 0.100
+[2025-12-05T09:54:04.155] Episode 682, return: 450.0, steps: 475, avg_loss: 114.64344445247907, epsilon: 0.100
+[2025-12-05T09:54:05.999] Episode 683, return: 550.0, steps: 529, avg_loss: 114.63760571567974, epsilon: 0.100
+[2025-12-05T09:54:07.971] Episode 684, return: 540.0, steps: 565, avg_loss: 114.64305968307406, epsilon: 0.100
+[2025-12-05T09:54:10.331] Episode 685, return: 750.0, steps: 679, avg_loss: 114.68939899525735, epsilon: 0.100
+[2025-12-05T09:54:12.288] Episode 686, return: 650.0, steps: 561, avg_loss: 114.68730205706102, epsilon: 0.100
+[2025-12-05T09:54:13.654] Episode 687, return: 370.0, steps: 391, avg_loss: 114.71219062970653, epsilon: 0.100
+[2025-12-05T09:54:15.505] Episode 688, return: 770.0, steps: 529, avg_loss: 114.70891272230682, epsilon: 0.100
+[2025-12-05T09:54:17.326] Episode 689, return: 510.0, steps: 521, avg_loss: 114.69454693992992, epsilon: 0.100
+[2025-12-05T09:54:19.707] Episode 690, return: 760.0, steps: 683, avg_loss: 114.69082471877353, epsilon: 0.100
+[2025-12-05T09:54:21.446] Episode 691, return: 220.0, steps: 501, avg_loss: 114.67724311845897, epsilon: 0.100
+[2025-12-05T09:54:23.793] Episode 692, return: 870.0, steps: 669, avg_loss: 114.68035066277433, epsilon: 0.100
+[2025-12-05T09:54:25.934] Episode 693, return: 730.0, steps: 617, avg_loss: 114.71924150197947, epsilon: 0.100
+[2025-12-05T09:54:27.396] Episode 694, return: 310.0, steps: 421, avg_loss: 114.70426387517705, epsilon: 0.100
+[2025-12-05T09:54:28.915] Episode 695, return: 380.0, steps: 437, avg_loss: 114.68723981780703, epsilon: 0.100
+[2025-12-05T09:54:31.493] Episode 696, return: 1080.0, steps: 741, avg_loss: 114.69145282297765, epsilon: 0.100
+[2025-12-05T09:54:33.668] Episode 697, return: 720.0, steps: 627, avg_loss: 114.73551460852552, epsilon: 0.100
+[2025-12-05T09:54:35.606] Episode 698, return: 900.0, steps: 559, avg_loss: 114.77849729304323, epsilon: 0.100
+[2025-12-05T09:54:37.417] Episode 699, return: 530.0, steps: 521, avg_loss: 114.74268533331153, epsilon: 0.100
+Reinforcement Learning Status:
+	Completed 700 training episodes
+	Average Rewards over all training: 573.31
+	Average Rewards for last 100 episodes: 572.80
+	Average Length  for last 100 episodes: 570.10
+	Average Time per episode (last 100): 1.9775 seconds
+------------------------------------------------------------
+[2025-12-05T09:54:39.889] Episode 700, return: 740.0, steps: 713, avg_loss: 114.76418683740191, epsilon: 0.100
+[2025-12-05T09:54:41.862] Episode 701, return: 480.0, steps: 569, avg_loss: 114.72998531825931, epsilon: 0.100
+[2025-12-05T09:54:43.591] Episode 702, return: 370.0, steps: 495, avg_loss: 114.72208116940227, epsilon: 0.100
+[2025-12-05T09:54:45.635] Episode 703, return: 1010.0, steps: 591, avg_loss: 114.73022606482526, epsilon: 0.100
+[2025-12-05T09:54:47.168] Episode 704, return: 350.0, steps: 441, avg_loss: 114.70832507254909, epsilon: 0.100
+[2025-12-05T09:54:48.854] Episode 705, return: 420.0, steps: 487, avg_loss: 114.73982034343808, epsilon: 0.100
+[2025-12-05T09:54:50.160] Episode 706, return: 280.0, steps: 375, avg_loss: 114.72236822243761, epsilon: 0.100
+[2025-12-05T09:54:51.702] Episode 707, return: 290.0, steps: 445, avg_loss: 114.7649285778206, epsilon: 0.100
+[2025-12-05T09:54:53.558] Episode 708, return: 440.0, steps: 529, avg_loss: 114.81566204685382, epsilon: 0.100
+[2025-12-05T09:54:55.493] Episode 709, return: 530.0, steps: 557, avg_loss: 114.8234233642179, epsilon: 0.100
+[2025-12-05T09:54:56.950] Episode 710, return: 420.0, steps: 419, avg_loss: 114.86087348695814, epsilon: 0.100
+[2025-12-05T09:54:59.035] Episode 711, return: 470.0, steps: 597, avg_loss: 114.8550830281504, epsilon: 0.100
+[2025-12-05T09:55:00.580] Episode 712, return: 550.0, steps: 445, avg_loss: 114.8031438177434, epsilon: 0.100
+[2025-12-05T09:55:02.366] Episode 713, return: 470.0, steps: 513, avg_loss: 114.82277370915094, epsilon: 0.100
+[2025-12-05T09:55:04.373] Episode 714, return: 780.0, steps: 575, avg_loss: 114.80748124871718, epsilon: 0.100
+[2025-12-05T09:55:06.390] Episode 715, return: 800.0, steps: 581, avg_loss: 114.76710135004863, epsilon: 0.100
+[2025-12-05T09:55:07.750] Episode 716, return: 250.0, steps: 391, avg_loss: 114.75781217767658, epsilon: 0.100
+[2025-12-05T09:55:09.907] Episode 717, return: 710.0, steps: 619, avg_loss: 114.77591337939003, epsilon: 0.100
+[2025-12-05T09:55:11.784] Episode 718, return: 590.0, steps: 533, avg_loss: 114.76974040399567, epsilon: 0.100
+[2025-12-05T09:55:13.170] Episode 719, return: 240.0, steps: 397, avg_loss: 114.75939229556397, epsilon: 0.100
+[2025-12-05T09:55:15.081] Episode 720, return: 520.0, steps: 549, avg_loss: 114.74308613397974, epsilon: 0.100
+[2025-12-05T09:55:17.738] Episode 721, return: 1340.0, steps: 763, avg_loss: 114.74892975442278, epsilon: 0.100
+[2025-12-05T09:55:19.863] Episode 722, return: 370.0, steps: 613, avg_loss: 114.73295071484453, epsilon: 0.100
+[2025-12-05T09:55:21.678] Episode 723, return: 510.0, steps: 523, avg_loss: 114.73481530618155, epsilon: 0.100
+[2025-12-05T09:55:23.163] Episode 724, return: 290.0, steps: 423, avg_loss: 114.7829391566141, epsilon: 0.100
+[2025-12-05T09:55:26.064] Episode 725, return: 1100.0, steps: 837, avg_loss: 114.81373216620419, epsilon: 0.100
+[2025-12-05T09:55:27.452] Episode 726, return: 350.0, steps: 399, avg_loss: 114.80433241067523, epsilon: 0.100
+[2025-12-05T09:55:28.703] Episode 727, return: 330.0, steps: 359, avg_loss: 114.80746994214505, epsilon: 0.100
+[2025-12-05T09:55:30.427] Episode 728, return: 510.0, steps: 493, avg_loss: 114.82084262383542, epsilon: 0.100
+[2025-12-05T09:55:32.892] Episode 729, return: 890.0, steps: 709, avg_loss: 114.88315882777779, epsilon: 0.100
+[2025-12-05T09:55:34.738] Episode 730, return: 520.0, steps: 531, avg_loss: 114.88432574854102, epsilon: 0.100
+[2025-12-05T09:55:36.806] Episode 731, return: 950.0, steps: 593, avg_loss: 114.89213047245777, epsilon: 0.100
+[2025-12-05T09:55:38.312] Episode 732, return: 440.0, steps: 433, avg_loss: 114.86807646698463, epsilon: 0.100
+[2025-12-05T09:55:41.132] Episode 733, return: 1070.0, steps: 807, avg_loss: 114.88674849833421, epsilon: 0.100
+[2025-12-05T09:55:44.148] Episode 734, return: 1120.0, steps: 867, avg_loss: 114.89483923003795, epsilon: 0.100
+[2025-12-05T09:55:46.343] Episode 735, return: 920.0, steps: 631, avg_loss: 114.87782387445849, epsilon: 0.100
+[2025-12-05T09:55:48.101] Episode 736, return: 380.0, steps: 505, avg_loss: 114.91700490885877, epsilon: 0.100
+[2025-12-05T09:55:49.801] Episode 737, return: 340.0, steps: 489, avg_loss: 114.96089609543911, epsilon: 0.100
+[2025-12-05T09:55:52.684] Episode 738, return: 690.0, steps: 825, avg_loss: 115.020957161249, epsilon: 0.100
+[2025-12-05T09:55:55.643] Episode 739, return: 830.0, steps: 847, avg_loss: 115.01085621470244, epsilon: 0.100
+[2025-12-05T09:55:57.724] Episode 740, return: 560.0, steps: 599, avg_loss: 115.00534080198841, epsilon: 0.100
+[2025-12-05T09:55:59.524] Episode 741, return: 420.0, steps: 515, avg_loss: 115.01056867142947, epsilon: 0.100
+[2025-12-05T09:56:01.200] Episode 742, return: 420.0, steps: 481, avg_loss: 115.00853819148533, epsilon: 0.100
+[2025-12-05T09:56:04.355] Episode 743, return: 1620.0, steps: 905, avg_loss: 115.00390825006745, epsilon: 0.100
+[2025-12-05T09:56:06.941] Episode 744, return: 1030.0, steps: 739, avg_loss: 115.05234858502352, epsilon: 0.100
+[2025-12-05T09:56:08.525] Episode 745, return: 320.0, steps: 455, avg_loss: 115.0925183213373, epsilon: 0.100
+[2025-12-05T09:56:10.040] Episode 746, return: 340.0, steps: 435, avg_loss: 115.09932952007108, epsilon: 0.100
+[2025-12-05T09:56:11.742] Episode 747, return: 410.0, steps: 491, avg_loss: 115.13912224578885, epsilon: 0.100
+[2025-12-05T09:56:14.277] Episode 748, return: 690.0, steps: 727, avg_loss: 115.14641697038688, epsilon: 0.100
+[2025-12-05T09:56:16.546] Episode 749, return: 650.0, steps: 651, avg_loss: 115.15168968800317, epsilon: 0.100
+[2025-12-05T09:56:18.828] Episode 750, return: 800.0, steps: 657, avg_loss: 115.16901642225348, epsilon: 0.100
+[2025-12-05T09:56:20.686] Episode 751, return: 240.0, steps: 535, avg_loss: 115.16821678044138, epsilon: 0.100
+[2025-12-05T09:56:23.705] Episode 752, return: 1380.0, steps: 865, avg_loss: 115.19111256472131, epsilon: 0.100
+[2025-12-05T09:56:25.075] Episode 753, return: 310.0, steps: 383, avg_loss: 115.20110373106785, epsilon: 0.100
+[2025-12-05T09:56:26.801] Episode 754, return: 380.0, steps: 449, avg_loss: 115.19732247959054, epsilon: 0.100
+[2025-12-05T09:56:29.258] Episode 755, return: 810.0, steps: 647, avg_loss: 115.17716607388722, epsilon: 0.100
+[2025-12-05T09:56:31.504] Episode 756, return: 550.0, steps: 585, avg_loss: 115.13639260217968, epsilon: 0.100
+[2025-12-05T09:56:34.564] Episode 757, return: 1150.0, steps: 801, avg_loss: 115.14573725378423, epsilon: 0.100
+[2025-12-05T09:56:36.512] Episode 758, return: 420.0, steps: 501, avg_loss: 115.14992500827319, epsilon: 0.100
+[2025-12-05T09:56:38.935] Episode 759, return: 700.0, steps: 637, avg_loss: 115.15164773963636, epsilon: 0.100
+[2025-12-05T09:56:42.141] Episode 760, return: 1240.0, steps: 837, avg_loss: 115.13700286769003, epsilon: 0.100
+[2025-12-05T09:56:43.943] Episode 761, return: 540.0, steps: 477, avg_loss: 115.14602843836501, epsilon: 0.100
+[2025-12-05T09:56:46.711] Episode 762, return: 540.0, steps: 721, avg_loss: 115.1257701944474, epsilon: 0.100
+[2025-12-05T09:56:49.619] Episode 763, return: 490.0, steps: 769, avg_loss: 115.0666199980742, epsilon: 0.100
+[2025-12-05T09:56:52.459] Episode 764, return: 1300.0, steps: 739, avg_loss: 115.05944912760938, epsilon: 0.100
+[2025-12-05T09:56:54.100] Episode 765, return: 310.0, steps: 425, avg_loss: 115.07417933238747, epsilon: 0.100
+[2025-12-05T09:56:56.239] Episode 766, return: 600.0, steps: 559, avg_loss: 115.10120533181322, epsilon: 0.100
+[2025-12-05T09:56:58.320] Episode 767, return: 680.0, steps: 543, avg_loss: 115.12107935002537, epsilon: 0.100
+[2025-12-05T09:56:59.955] Episode 768, return: 370.0, steps: 433, avg_loss: 115.15739888982002, epsilon: 0.100
+[2025-12-05T09:57:01.528] Episode 769, return: 460.0, steps: 415, avg_loss: 115.1673849017612, epsilon: 0.100
+[2025-12-05T09:57:03.524] Episode 770, return: 390.0, steps: 519, avg_loss: 115.19831004729178, epsilon: 0.100
+[2025-12-05T09:57:06.207] Episode 771, return: 1240.0, steps: 705, avg_loss: 115.20090872550944, epsilon: 0.100
+[2025-12-05T09:57:08.051] Episode 772, return: 460.0, steps: 483, avg_loss: 115.22036984978703, epsilon: 0.100
+[2025-12-05T09:57:11.449] Episode 773, return: 1940.0, steps: 889, avg_loss: 115.28815131373662, epsilon: 0.100
+[2025-12-05T09:57:13.744] Episode 774, return: 330.0, steps: 601, avg_loss: 115.27805994033005, epsilon: 0.100
+[2025-12-05T09:57:15.325] Episode 775, return: 230.0, steps: 413, avg_loss: 115.34913902147098, epsilon: 0.100
+[2025-12-05T09:57:17.100] Episode 776, return: 480.0, steps: 465, avg_loss: 115.39848395384915, epsilon: 0.100
+[2025-12-05T09:57:19.066] Episode 777, return: 450.0, steps: 511, avg_loss: 115.46204982664749, epsilon: 0.100
+[2025-12-05T09:57:21.941] Episode 778, return: 850.0, steps: 745, avg_loss: 115.49826816940173, epsilon: 0.100
+[2025-12-05T09:57:23.513] Episode 779, return: 300.0, steps: 419, avg_loss: 115.54954763180176, epsilon: 0.100
+[2025-12-05T09:57:26.379] Episode 780, return: 860.0, steps: 757, avg_loss: 115.60691443418618, epsilon: 0.100
+[2025-12-05T09:57:28.389] Episode 781, return: 580.0, steps: 541, avg_loss: 115.65497203719009, epsilon: 0.100
+[2025-12-05T09:57:30.627] Episode 782, return: 610.0, steps: 589, avg_loss: 115.66287118990418, epsilon: 0.100
+[2025-12-05T09:57:32.633] Episode 783, return: 460.0, steps: 529, avg_loss: 115.75254097939688, epsilon: 0.100
+[2025-12-05T09:57:35.132] Episode 784, return: 500.0, steps: 665, avg_loss: 115.80734265895654, epsilon: 0.100
+[2025-12-05T09:57:37.089] Episode 785, return: 580.0, steps: 513, avg_loss: 115.83945472337685, epsilon: 0.100
+[2025-12-05T09:57:40.121] Episode 786, return: 850.0, steps: 801, avg_loss: 115.97707407276559, epsilon: 0.100
+[2025-12-05T09:57:41.827] Episode 787, return: 350.0, steps: 451, avg_loss: 116.12685094318982, epsilon: 0.100
+[2025-12-05T09:57:43.974] Episode 788, return: 530.0, steps: 573, avg_loss: 116.21379793648877, epsilon: 0.100
+[2025-12-05T09:57:45.415] Episode 789, return: 230.0, steps: 381, avg_loss: 116.29756839984869, epsilon: 0.100
+[2025-12-05T09:57:47.502] Episode 790, return: 400.0, steps: 551, avg_loss: 116.2910325814441, epsilon: 0.100
+[2025-12-05T09:57:49.785] Episode 791, return: 380.0, steps: 603, avg_loss: 116.38962496230386, epsilon: 0.100
+[2025-12-05T09:57:52.474] Episode 792, return: 800.0, steps: 711, avg_loss: 116.45102898298975, epsilon: 0.100
+[2025-12-05T09:57:54.430] Episode 793, return: 500.0, steps: 517, avg_loss: 116.47461837519849, epsilon: 0.100
+[2025-12-05T09:57:56.645] Episode 794, return: 470.0, steps: 591, avg_loss: 116.62638595743454, epsilon: 0.100
+[2025-12-05T09:57:58.625] Episode 795, return: 350.0, steps: 493, avg_loss: 116.65634409658037, epsilon: 0.100
+[2025-12-05T09:58:01.205] Episode 796, return: 1080.0, steps: 655, avg_loss: 116.80643698282657, epsilon: 0.100
+[2025-12-05T09:58:04.360] Episode 797, return: 1120.0, steps: 799, avg_loss: 116.78283158858244, epsilon: 0.100
+[2025-12-05T09:58:08.207] Episode 798, return: 1220.0, steps: 991, avg_loss: 116.90343440134885, epsilon: 0.100
+[2025-12-05T09:58:10.150] Episode 799, return: 630.0, steps: 515, avg_loss: 116.90673829111962, epsilon: 0.100
+Reinforcement Learning Status:
+	Completed 800 training episodes
+	Average Rewards over all training: 579.85
+	Average Rewards for last 100 episodes: 625.60
+	Average Length  for last 100 episodes: 584.20
+	Average Time per episode (last 100): 2.1152 seconds
+------------------------------------------------------------
+[2025-12-05T09:58:12.096] Episode 800, return: 430.0, steps: 507, avg_loss: 116.97003048111985, epsilon: 0.100
+[2025-12-05T09:58:13.785] Episode 801, return: 470.0, steps: 443, avg_loss: 116.96251020001165, epsilon: 0.100
+[2025-12-05T09:58:15.989] Episode 802, return: 470.0, steps: 581, avg_loss: 117.02600294703863, epsilon: 0.100
+[2025-12-05T09:58:18.012] Episode 803, return: 640.0, steps: 535, avg_loss: 117.1681200727118, epsilon: 0.100
+[2025-12-05T09:58:20.598] Episode 804, return: 710.0, steps: 645, avg_loss: 117.26901636780333, epsilon: 0.100
+[2025-12-05T09:58:22.843] Episode 805, return: 710.0, steps: 581, avg_loss: 117.33161320313789, epsilon: 0.100
+[2025-12-05T09:58:24.152] Episode 806, return: 300.0, steps: 345, avg_loss: 117.38161223693075, epsilon: 0.100
+[2025-12-05T09:58:26.681] Episode 807, return: 610.0, steps: 667, avg_loss: 117.43498523417762, epsilon: 0.100
+[2025-12-05T09:58:28.199] Episode 808, return: 180.0, steps: 403, avg_loss: 117.40653823935932, epsilon: 0.100
+[2025-12-05T09:58:29.869] Episode 809, return: 310.0, steps: 441, avg_loss: 117.38394427725436, epsilon: 0.100
+[2025-12-05T09:58:31.357] Episode 810, return: 240.0, steps: 391, avg_loss: 117.41068486721021, epsilon: 0.100
+[2025-12-05T09:58:33.212] Episode 811, return: 570.0, steps: 489, avg_loss: 117.36447830055049, epsilon: 0.100
+[2025-12-05T09:58:35.553] Episode 812, return: 580.0, steps: 615, avg_loss: 117.3794924140759, epsilon: 0.100
+[2025-12-05T09:58:36.463] Episode 813, return: 110.0, steps: 239, avg_loss: 117.36393858436298, epsilon: 0.100
+[2025-12-05T09:58:38.165] Episode 814, return: 300.0, steps: 447, avg_loss: 117.37673954091548, epsilon: 0.100
+[2025-12-05T09:58:40.683] Episode 815, return: 660.0, steps: 663, avg_loss: 117.36239680749404, epsilon: 0.100
+[2025-12-05T09:58:43.859] Episode 816, return: 690.0, steps: 803, avg_loss: 117.38168518086046, epsilon: 0.100
+[2025-12-05T09:58:45.651] Episode 817, return: 400.0, steps: 479, avg_loss: 117.33898440437261, epsilon: 0.100
+[2025-12-05T09:58:50.359] Episode 818, return: 1260.0, steps: 1243, avg_loss: 117.2970319159562, epsilon: 0.100
+[2025-12-05T09:58:52.642] Episode 819, return: 670.0, steps: 599, avg_loss: 117.30863485768307, epsilon: 0.100
+[2025-12-05T09:58:55.279] Episode 820, return: 410.0, steps: 693, avg_loss: 117.26972499731251, epsilon: 0.100
+[2025-12-05T09:58:58.039] Episode 821, return: 710.0, steps: 725, avg_loss: 117.28196645181954, epsilon: 0.100
+[2025-12-05T09:58:59.759] Episode 822, return: 410.0, steps: 453, avg_loss: 117.25753200915678, epsilon: 0.100
+[2025-12-05T09:59:01.281] Episode 823, return: 280.0, steps: 401, avg_loss: 117.24638335324914, epsilon: 0.100
+[2025-12-05T09:59:02.755] Episode 824, return: 280.0, steps: 377, avg_loss: 117.23472839941623, epsilon: 0.100
+[2025-12-05T09:59:05.388] Episode 825, return: 1020.0, steps: 683, avg_loss: 117.22428169946093, epsilon: 0.100
+[2025-12-05T09:59:07.026] Episode 826, return: 490.0, steps: 431, avg_loss: 117.21026436547463, epsilon: 0.100
+[2025-12-05T09:59:08.618] Episode 827, return: 270.0, steps: 421, avg_loss: 117.19365329944635, epsilon: 0.100
+[2025-12-05T09:59:11.259] Episode 828, return: 1920.0, steps: 695, avg_loss: 117.26527363136681, epsilon: 0.100
+[2025-12-05T09:59:12.871] Episode 829, return: 330.0, steps: 427, avg_loss: 117.29220395756884, epsilon: 0.100
+[2025-12-05T09:59:15.333] Episode 830, return: 480.0, steps: 649, avg_loss: 117.41275096459032, epsilon: 0.100
+[2025-12-05T09:59:17.124] Episode 831, return: 310.0, steps: 467, avg_loss: 117.40944849833664, epsilon: 0.100
+[2025-12-05T09:59:18.765] Episode 832, return: 380.0, steps: 433, avg_loss: 117.45967305245637, epsilon: 0.100
+[2025-12-05T09:59:20.273] Episode 833, return: 400.0, steps: 393, avg_loss: 117.49017256054879, epsilon: 0.100
+[2025-12-05T09:59:23.035] Episode 834, return: 1350.0, steps: 725, avg_loss: 117.47359551924032, epsilon: 0.100
+[2025-12-05T09:59:25.260] Episode 835, return: 560.0, steps: 589, avg_loss: 117.50859432896571, epsilon: 0.100
+[2025-12-05T09:59:28.522] Episode 836, return: 930.0, steps: 863, avg_loss: 117.50691573288255, epsilon: 0.100
+[2025-12-05T09:59:29.770] Episode 837, return: 290.0, steps: 331, avg_loss: 117.58417970185705, epsilon: 0.100
+[2025-12-05T09:59:31.432] Episode 838, return: 560.0, steps: 437, avg_loss: 117.57765897068475, epsilon: 0.100
+[2025-12-05T09:59:32.653] Episode 839, return: 250.0, steps: 325, avg_loss: 117.65358698026422, epsilon: 0.100
+[2025-12-05T09:59:35.423] Episode 840, return: 590.0, steps: 733, avg_loss: 117.66927600156683, epsilon: 0.100
+[2025-12-05T09:59:37.903] Episode 841, return: 570.0, steps: 659, avg_loss: 117.68931565997867, epsilon: 0.100
+[2025-12-05T09:59:39.712] Episode 842, return: 520.0, steps: 483, avg_loss: 117.67641392519673, epsilon: 0.100
+[2025-12-05T09:59:42.420] Episode 843, return: 620.0, steps: 715, avg_loss: 117.6840801042164, epsilon: 0.100
+[2025-12-05T09:59:43.725] Episode 844, return: 320.0, steps: 349, avg_loss: 117.68063851461568, epsilon: 0.100
+[2025-12-05T09:59:45.299] Episode 845, return: 260.0, steps: 419, avg_loss: 117.68929384787711, epsilon: 0.100
+[2025-12-05T09:59:47.375] Episode 846, return: 390.0, steps: 553, avg_loss: 117.67395799777704, epsilon: 0.100
+[2025-12-05T09:59:50.204] Episode 847, return: 1280.0, steps: 755, avg_loss: 117.67072164671983, epsilon: 0.100
+[2025-12-05T09:59:52.423] Episode 848, return: 650.0, steps: 589, avg_loss: 117.65483195598974, epsilon: 0.100
+[2025-12-05T09:59:54.466] Episode 849, return: 560.0, steps: 545, avg_loss: 117.65477972484128, epsilon: 0.100
+[2025-12-05T09:59:58.506] Episode 850, return: 1310.0, steps: 1081, avg_loss: 117.7055756619889, epsilon: 0.100
+[2025-12-05T10:00:00.804] Episode 851, return: 540.0, steps: 613, avg_loss: 117.71452171822631, epsilon: 0.100
+[2025-12-05T10:00:03.901] Episode 852, return: 820.0, steps: 825, avg_loss: 117.74654011996574, epsilon: 0.100
+[2025-12-05T10:00:05.478] Episode 853, return: 470.0, steps: 423, avg_loss: 117.73768743485458, epsilon: 0.100
+[2025-12-05T10:00:09.104] Episode 854, return: 1190.0, steps: 967, avg_loss: 117.76304173597718, epsilon: 0.100
+[2025-12-05T10:00:11.902] Episode 855, return: 860.0, steps: 747, avg_loss: 117.73588064169597, epsilon: 0.100
+[2025-12-05T10:00:13.982] Episode 856, return: 310.0, steps: 557, avg_loss: 117.78738235922829, epsilon: 0.100
+[2025-12-05T10:00:16.847] Episode 857, return: 1280.0, steps: 755, avg_loss: 117.89158979857059, epsilon: 0.100
+[2025-12-05T10:00:19.401] Episode 858, return: 600.0, steps: 681, avg_loss: 117.93515609081386, epsilon: 0.100
+[2025-12-05T10:00:22.218] Episode 859, return: 630.0, steps: 747, avg_loss: 117.93774377074472, epsilon: 0.100
+[2025-12-05T10:00:24.193] Episode 860, return: 700.0, steps: 523, avg_loss: 117.94923216491132, epsilon: 0.100
+[2025-12-05T10:00:25.776] Episode 861, return: 260.0, steps: 417, avg_loss: 117.9658651152815, epsilon: 0.100
+[2025-12-05T10:00:27.509] Episode 862, return: 460.0, steps: 461, avg_loss: 117.9277107732542, epsilon: 0.100
+[2025-12-05T10:00:28.833] Episode 863, return: 340.0, steps: 353, avg_loss: 117.90539458526646, epsilon: 0.100
+[2025-12-05T10:00:30.440] Episode 864, return: 360.0, steps: 429, avg_loss: 117.88851449104695, epsilon: 0.100
+[2025-12-05T10:00:32.431] Episode 865, return: 550.0, steps: 525, avg_loss: 117.88912867171811, epsilon: 0.100
+[2025-12-05T10:00:34.196] Episode 866, return: 460.0, steps: 471, avg_loss: 117.88794267772863, epsilon: 0.100
+[2025-12-05T10:00:35.849] Episode 867, return: 390.0, steps: 431, avg_loss: 117.9095897578392, epsilon: 0.100
+[2025-12-05T10:00:38.222] Episode 868, return: 630.0, steps: 633, avg_loss: 117.87539734497592, epsilon: 0.100
+[2025-12-05T10:00:39.625] Episode 869, return: 310.0, steps: 373, avg_loss: 117.84925953941985, epsilon: 0.100
+[2025-12-05T10:00:41.259] Episode 870, return: 440.0, steps: 435, avg_loss: 117.84696869141986, epsilon: 0.100
+[2025-12-05T10:00:42.784] Episode 871, return: 240.0, steps: 411, avg_loss: 117.85025159112496, epsilon: 0.100
+[2025-12-05T10:00:44.881] Episode 872, return: 470.0, steps: 565, avg_loss: 117.81747030950542, epsilon: 0.100
+[2025-12-05T10:00:47.432] Episode 873, return: 770.0, steps: 689, avg_loss: 117.80822496688285, epsilon: 0.100
+[2025-12-05T10:00:49.155] Episode 874, return: 330.0, steps: 463, avg_loss: 117.77949599436747, epsilon: 0.100
+[2025-12-05T10:00:51.014] Episode 875, return: 670.0, steps: 501, avg_loss: 117.76993486741107, epsilon: 0.100
+[2025-12-05T10:00:55.101] Episode 876, return: 1990.0, steps: 1087, avg_loss: 117.73467593535946, epsilon: 0.100
+[2025-12-05T10:00:56.707] Episode 877, return: 330.0, steps: 425, avg_loss: 117.72128404468104, epsilon: 0.100
+[2025-12-05T10:00:59.140] Episode 878, return: 740.0, steps: 641, avg_loss: 117.71228083650038, epsilon: 0.100
+[2025-12-05T10:01:01.853] Episode 879, return: 760.0, steps: 715, avg_loss: 117.80309719101632, epsilon: 0.100
+[2025-12-05T10:01:03.454] Episode 880, return: 460.0, steps: 421, avg_loss: 117.79494460775243, epsilon: 0.100
+[2025-12-05T10:01:04.906] Episode 881, return: 180.0, steps: 387, avg_loss: 117.75864463928464, epsilon: 0.100
+[2025-12-05T10:01:06.866] Episode 882, return: 470.0, steps: 513, avg_loss: 117.7468488782281, epsilon: 0.100
+[2025-12-05T10:01:09.198] Episode 883, return: 480.0, steps: 615, avg_loss: 117.74282947379577, epsilon: 0.100
+[2025-12-05T10:01:13.163] Episode 884, return: 1580.0, steps: 1043, avg_loss: 117.7367126936814, epsilon: 0.100
+[2025-12-05T10:01:16.791] Episode 885, return: 890.0, steps: 963, avg_loss: 117.6972525985937, epsilon: 0.100
+[2025-12-05T10:01:19.272] Episode 886, return: 960.0, steps: 655, avg_loss: 117.71205792539337, epsilon: 0.100
+[2025-12-05T10:01:23.652] Episode 887, return: 1670.0, steps: 1161, avg_loss: 117.7285786017291, epsilon: 0.100
+[2025-12-05T10:01:26.326] Episode 888, return: 460.0, steps: 703, avg_loss: 117.71757341296289, epsilon: 0.100
+[2025-12-05T10:01:30.417] Episode 889, return: 830.0, steps: 1073, avg_loss: 117.73127512906298, epsilon: 0.100
+[2025-12-05T10:01:32.082] Episode 890, return: 320.0, steps: 435, avg_loss: 117.74534026715591, epsilon: 0.100
+[2025-12-05T10:01:35.583] Episode 891, return: 1940.0, steps: 915, avg_loss: 117.75083583234854, epsilon: 0.100
+[2025-12-05T10:01:39.459] Episode 892, return: 1310.0, steps: 1017, avg_loss: 117.77921996764134, epsilon: 0.100
+[2025-12-05T10:01:40.979] Episode 893, return: 350.0, steps: 397, avg_loss: 117.76692385806307, epsilon: 0.100
+[2025-12-05T10:01:44.627] Episode 894, return: 1190.0, steps: 957, avg_loss: 117.79092527128218, epsilon: 0.100
+[2025-12-05T10:01:48.549] Episode 895, return: 910.0, steps: 1027, avg_loss: 117.7675183633535, epsilon: 0.100
+[2025-12-05T10:01:50.496] Episode 896, return: 260.0, steps: 517, avg_loss: 117.79087893383127, epsilon: 0.100
+[2025-12-05T10:01:51.997] Episode 897, return: 350.0, steps: 391, avg_loss: 117.80885669375293, epsilon: 0.100
+[2025-12-05T10:01:53.987] Episode 898, return: 430.0, steps: 517, avg_loss: 117.78727009229448, epsilon: 0.100
+[2025-12-05T10:01:56.827] Episode 899, return: 730.0, steps: 747, avg_loss: 117.76213964229548, epsilon: 0.100
+Reinforcement Learning Status:
+	Completed 900 training episodes
+	Average Rewards over all training: 585.07
+	Average Rewards for last 100 episodes: 626.80
+	Average Length  for last 100 episodes: 598.32
+	Average Time per episode (last 100): 2.2557 seconds
+------------------------------------------------------------
+[2025-12-05T10:01:58.742] Episode 900, return: 590.0, steps: 501, avg_loss: 117.77690341678982, epsilon: 0.100
+[2025-12-05T10:02:00.647] Episode 901, return: 320.0, steps: 497, avg_loss: 117.8168112972041, epsilon: 0.100
+[2025-12-05T10:02:02.927] Episode 902, return: 780.0, steps: 601, avg_loss: 117.88054602765385, epsilon: 0.100
+[2025-12-05T10:02:05.454] Episode 903, return: 1100.0, steps: 663, avg_loss: 117.88852041796713, epsilon: 0.100
+[2025-12-05T10:02:07.111] Episode 904, return: 460.0, steps: 437, avg_loss: 117.87297788274955, epsilon: 0.100
+[2025-12-05T10:02:09.754] Episode 905, return: 880.0, steps: 693, avg_loss: 117.83274471388445, epsilon: 0.100
+[2025-12-05T10:02:12.601] Episode 906, return: 720.0, steps: 747, avg_loss: 117.82223654651844, epsilon: 0.100
+[2025-12-05T10:02:14.335] Episode 907, return: 380.0, steps: 457, avg_loss: 117.80606336557933, epsilon: 0.100
+[2025-12-05T10:02:15.930] Episode 908, return: 330.0, steps: 423, avg_loss: 117.79819103216978, epsilon: 0.100
+[2025-12-05T10:02:18.160] Episode 909, return: 800.0, steps: 597, avg_loss: 117.77370074073363, epsilon: 0.100
+[2025-12-05T10:02:19.834] Episode 910, return: 470.0, steps: 447, avg_loss: 117.77570249950645, epsilon: 0.100
+[2025-12-05T10:02:23.320] Episode 911, return: 1320.0, steps: 925, avg_loss: 117.78763087540862, epsilon: 0.100
+[2025-12-05T10:02:24.795] Episode 912, return: 390.0, steps: 393, avg_loss: 117.79546942097505, epsilon: 0.100
+[2025-12-05T10:02:27.647] Episode 913, return: 1180.0, steps: 753, avg_loss: 117.84980425085313, epsilon: 0.100
+[2025-12-05T10:02:28.850] Episode 914, return: 150.0, steps: 317, avg_loss: 117.89456623059911, epsilon: 0.100
+[2025-12-05T10:02:30.731] Episode 915, return: 370.0, steps: 495, avg_loss: 117.88869403841024, epsilon: 0.100
+[2025-12-05T10:02:32.959] Episode 916, return: 630.0, steps: 583, avg_loss: 117.88634709872707, epsilon: 0.100
+[2025-12-05T10:02:34.708] Episode 917, return: 430.0, steps: 463, avg_loss: 117.8504118931876, epsilon: 0.100
+[2025-12-05T10:02:38.090] Episode 918, return: 2390.0, steps: 893, avg_loss: 117.88304814693363, epsilon: 0.100
+[2025-12-05T10:02:39.968] Episode 919, return: 430.0, steps: 491, avg_loss: 117.9630687294778, epsilon: 0.100
+[2025-12-05T10:02:42.616] Episode 920, return: 810.0, steps: 695, avg_loss: 118.00585049299139, epsilon: 0.100
+[2025-12-05T10:02:44.850] Episode 921, return: 740.0, steps: 593, avg_loss: 118.01818785655543, epsilon: 0.100
+[2025-12-05T10:02:46.956] Episode 922, return: 540.0, steps: 557, avg_loss: 118.09618464606527, epsilon: 0.100
+[2025-12-05T10:02:48.840] Episode 923, return: 360.0, steps: 499, avg_loss: 118.15513649071396, epsilon: 0.100
+[2025-12-05T10:02:51.444] Episode 924, return: 720.0, steps: 689, avg_loss: 118.21402921275569, epsilon: 0.100
+[2025-12-05T10:02:53.261] Episode 925, return: 450.0, steps: 475, avg_loss: 118.20417931911514, epsilon: 0.100
+[2025-12-05T10:02:54.934] Episode 926, return: 350.0, steps: 443, avg_loss: 118.23709746262428, epsilon: 0.100
+[2025-12-05T10:02:57.012] Episode 927, return: 360.0, steps: 543, avg_loss: 118.27485478952471, epsilon: 0.100
+[2025-12-05T10:02:58.324] Episode 928, return: 290.0, steps: 341, avg_loss: 118.27665691084265, epsilon: 0.100
+[2025-12-05T10:02:59.769] Episode 929, return: 220.0, steps: 379, avg_loss: 118.26755747249742, epsilon: 0.100
+[2025-12-05T10:03:01.271] Episode 930, return: 260.0, steps: 397, avg_loss: 118.25577766342244, epsilon: 0.100
+[2025-12-05T10:03:02.936] Episode 931, return: 370.0, steps: 433, avg_loss: 118.27669452523179, epsilon: 0.100
+[2025-12-05T10:03:05.081] Episode 932, return: 680.0, steps: 565, avg_loss: 118.33816092857055, epsilon: 0.100
+[2025-12-05T10:03:07.667] Episode 933, return: 1370.0, steps: 675, avg_loss: 118.35751092441326, epsilon: 0.100
+[2025-12-05T10:03:09.711] Episode 934, return: 490.0, steps: 539, avg_loss: 118.3762105955979, epsilon: 0.100
+[2025-12-05T10:03:12.553] Episode 935, return: 820.0, steps: 751, avg_loss: 118.5199534779205, epsilon: 0.100
+[2025-12-05T10:03:14.334] Episode 936, return: 620.0, steps: 475, avg_loss: 118.59798169399879, epsilon: 0.100
+[2025-12-05T10:03:17.576] Episode 937, return: 2190.0, steps: 853, avg_loss: 118.60502499615133, epsilon: 0.100
+[2025-12-05T10:03:19.985] Episode 938, return: 540.0, steps: 635, avg_loss: 118.65747690740207, epsilon: 0.100
+[2025-12-05T10:03:22.576] Episode 939, return: 440.0, steps: 687, avg_loss: 118.83293016090198, epsilon: 0.100
+[2025-12-05T10:03:24.365] Episode 940, return: 460.0, steps: 481, avg_loss: 118.99617377570844, epsilon: 0.100
+[2025-12-05T10:03:25.959] Episode 941, return: 370.0, steps: 429, avg_loss: 119.03604259540572, epsilon: 0.100
+[2025-12-05T10:03:27.620] Episode 942, return: 450.0, steps: 447, avg_loss: 119.12052147145731, epsilon: 0.100
+[2025-12-05T10:03:30.226] Episode 943, return: 710.0, steps: 697, avg_loss: 119.14732058470501, epsilon: 0.100
+[2025-12-05T10:03:32.401] Episode 944, return: 540.0, steps: 599, avg_loss: 119.1817687289124, epsilon: 0.100
+[2025-12-05T10:03:34.632] Episode 945, return: 850.0, steps: 643, avg_loss: 119.26640399642172, epsilon: 0.100
+[2025-12-05T10:03:35.808] Episode 946, return: 320.0, steps: 339, avg_loss: 119.39852753618239, epsilon: 0.100
+[2025-12-05T10:03:37.652] Episode 947, return: 720.0, steps: 533, avg_loss: 119.41260229658828, epsilon: 0.100
+[2025-12-05T10:03:39.734] Episode 948, return: 490.0, steps: 601, avg_loss: 119.50531970800034, epsilon: 0.100
+[2025-12-05T10:03:41.440] Episode 949, return: 490.0, steps: 489, avg_loss: 119.60480638339388, epsilon: 0.100
+[2025-12-05T10:03:43.143] Episode 950, return: 420.0, steps: 489, avg_loss: 119.63345510550533, epsilon: 0.100
+[2025-12-05T10:03:44.846] Episode 951, return: 460.0, steps: 491, avg_loss: 119.62605983293447, epsilon: 0.100
+[2025-12-05T10:03:48.030] Episode 952, return: 1280.0, steps: 917, avg_loss: 119.73844584523998, epsilon: 0.100
+[2025-12-05T10:03:51.721] Episode 953, return: 1190.0, steps: 1063, avg_loss: 119.76049561405861, epsilon: 0.100
+[2025-12-05T10:03:53.323] Episode 954, return: 340.0, steps: 455, avg_loss: 119.80082309067252, epsilon: 0.100
+[2025-12-05T10:03:55.923] Episode 955, return: 1120.0, steps: 749, avg_loss: 119.86513614301388, epsilon: 0.100
+[2025-12-05T10:03:57.423] Episode 956, return: 300.0, steps: 431, avg_loss: 119.88714286474828, epsilon: 0.100
+[2025-12-05T10:03:59.000] Episode 957, return: 590.0, steps: 453, avg_loss: 119.9388483461565, epsilon: 0.100
+[2025-12-05T10:04:00.849] Episode 958, return: 540.0, steps: 531, avg_loss: 119.93199737714595, epsilon: 0.100
+[2025-12-05T10:04:03.587] Episode 959, return: 880.0, steps: 787, avg_loss: 119.99526971223048, epsilon: 0.100
+[2025-12-05T10:04:05.830] Episode 960, return: 750.0, steps: 645, avg_loss: 120.00110103887897, epsilon: 0.100
+[2025-12-05T10:04:08.828] Episode 961, return: 740.0, steps: 863, avg_loss: 120.04759226878593, epsilon: 0.100
+[2025-12-05T10:04:10.720] Episode 962, return: 340.0, steps: 545, avg_loss: 120.04876114620865, epsilon: 0.100
+[2025-12-05T10:04:12.397] Episode 963, return: 330.0, steps: 483, avg_loss: 120.05540666239294, epsilon: 0.100
+[2025-12-05T10:04:15.371] Episode 964, return: 810.0, steps: 857, avg_loss: 120.1296067536793, epsilon: 0.100
+[2025-12-05T10:04:18.581] Episode 965, return: 1520.0, steps: 925, avg_loss: 120.11827528748294, epsilon: 0.100
+[2025-12-05T10:04:20.558] Episode 966, return: 440.0, steps: 569, avg_loss: 120.16103064174288, epsilon: 0.100
+[2025-12-05T10:04:22.179] Episode 967, return: 280.0, steps: 465, avg_loss: 120.13473403816566, epsilon: 0.100
+[2025-12-05T10:04:24.964] Episode 968, return: 790.0, steps: 803, avg_loss: 120.17655455524493, epsilon: 0.100
+[2025-12-05T10:04:26.827] Episode 969, return: 480.0, steps: 537, avg_loss: 120.14782248711627, epsilon: 0.100
+[2025-12-05T10:04:28.102] Episode 970, return: 360.0, steps: 367, avg_loss: 120.11453073751176, epsilon: 0.100
+[2025-12-05T10:04:30.858] Episode 971, return: 1290.0, steps: 793, avg_loss: 120.05666310251593, epsilon: 0.100
+[2025-12-05T10:04:32.450] Episode 972, return: 340.0, steps: 459, avg_loss: 120.03238301552982, epsilon: 0.100
+[2025-12-05T10:04:34.623] Episode 973, return: 1150.0, steps: 625, avg_loss: 119.98386784090485, epsilon: 0.100
+[2025-12-05T10:04:37.058] Episode 974, return: 700.0, steps: 699, avg_loss: 119.95076422766681, epsilon: 0.100
+[2025-12-05T10:04:39.044] Episode 975, return: 620.0, steps: 571, avg_loss: 119.936011072401, epsilon: 0.100
+[2025-12-05T10:04:40.293] Episode 976, return: 300.0, steps: 359, avg_loss: 119.89973065107363, epsilon: 0.100
+[2025-12-05T10:04:43.560] Episode 977, return: 1020.0, steps: 943, avg_loss: 119.85088368040022, epsilon: 0.100
+[2025-12-05T10:04:45.091] Episode 978, return: 360.0, steps: 441, avg_loss: 119.82761039550455, epsilon: 0.100
+[2025-12-05T10:04:46.789] Episode 979, return: 550.0, steps: 489, avg_loss: 119.77086630273386, epsilon: 0.100
+[2025-12-05T10:04:48.967] Episode 980, return: 720.0, steps: 627, avg_loss: 119.71862839115553, epsilon: 0.100
+[2025-12-05T10:04:51.043] Episode 981, return: 450.0, steps: 599, avg_loss: 119.67717487034518, epsilon: 0.100
+[2025-12-05T10:04:54.242] Episode 982, return: 840.0, steps: 919, avg_loss: 119.63098883940057, epsilon: 0.100
+[2025-12-05T10:04:55.973] Episode 983, return: 360.0, steps: 499, avg_loss: 119.60488737114592, epsilon: 0.100
+[2025-12-05T10:04:58.559] Episode 984, return: 770.0, steps: 747, avg_loss: 119.55709782354425, epsilon: 0.100
+[2025-12-05T10:05:00.184] Episode 985, return: 470.0, steps: 469, avg_loss: 119.52875989211552, epsilon: 0.100
+[2025-12-05T10:05:02.363] Episode 986, return: 520.0, steps: 629, avg_loss: 119.49929230293651, epsilon: 0.100
+[2025-12-05T10:05:03.836] Episode 987, return: 360.0, steps: 425, avg_loss: 119.47488252306948, epsilon: 0.100
+[2025-12-05T10:05:05.314] Episode 988, return: 300.0, steps: 423, avg_loss: 119.45495326049975, epsilon: 0.100
+[2025-12-05T10:05:06.844] Episode 989, return: 320.0, steps: 443, avg_loss: 119.44316898012929, epsilon: 0.100
+[2025-12-05T10:05:09.394] Episode 990, return: 890.0, steps: 735, avg_loss: 119.4094870057064, epsilon: 0.100
+[2025-12-05T10:05:11.190] Episode 991, return: 320.0, steps: 519, avg_loss: 119.41603949538965, epsilon: 0.100
+[2025-12-05T10:05:12.562] Episode 992, return: 350.0, steps: 395, avg_loss: 119.40406314539574, epsilon: 0.100
+[2025-12-05T10:05:14.809] Episode 993, return: 710.0, steps: 649, avg_loss: 119.3867526100345, epsilon: 0.100
+[2025-12-05T10:05:17.380] Episode 994, return: 780.0, steps: 741, avg_loss: 119.32789241163546, epsilon: 0.100
+[2025-12-05T10:05:19.284] Episode 995, return: 890.0, steps: 549, avg_loss: 119.29214651305287, epsilon: 0.100
+[2025-12-05T10:05:20.816] Episode 996, return: 500.0, steps: 441, avg_loss: 119.26716234800128, epsilon: 0.100
+[2025-12-05T10:05:23.464] Episode 997, return: 860.0, steps: 721, avg_loss: 119.20934679589212, epsilon: 0.100
+[2025-12-05T10:05:25.646] Episode 998, return: 600.0, steps: 627, avg_loss: 119.18977278241263, epsilon: 0.100
+[2025-12-05T10:05:27.312] Episode 999, return: 550.0, steps: 479, avg_loss: 119.1837568549199, epsilon: 0.100
+Reinforcement Learning Status:
+	Completed 1000 training episodes
+	Average Rewards over all training: 590.55
+	Average Rewards for last 100 episodes: 639.90
+	Average Length  for last 100 episodes: 582.98
+	Average Time per episode (last 100): 2.0961 seconds
+------------------------------------------------------------
+loading qnet_best.pt
+Running 10 Testing episodes
+[Testing] return: 210.0, steps: 735
+[Testing] return: 210.0, steps: 735
+[Testing] return: 210.0, steps: 735
+[Testing] return: 210.0, steps: 735
+[Testing] return: 210.0, steps: 735
+[Testing] return: 210.0, steps: 735
+[Testing] return: 210.0, steps: 735
+[Testing] return: 210.0, steps: 735
+[Testing] return: 210.0, steps: 735
+[Testing] return: 210.0, steps: 735
+==== SLURM job finished at Fri Dec  5 10:05:40 AM EST 2025 ====

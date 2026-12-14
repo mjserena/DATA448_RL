@@ -1,0 +1,785 @@
+==== SLURM job started on gu04.sciclone.wm.edu at Thu Dec  4 07:32:47 AM EST 2025 ====
+Loading miniforge3...
+Initializing conda in this non-interactive shell
+Activating env: data448...
+Changing to project directory...
+PWD after cd: /sciclone/home/mjserena/data448
+Now running MsPacman.py...
+2025-12-04T07:32:53.064
+Python: 3.8.20 | packaged by conda-forge | (default, Sep 30 2024, 17:52:49) 
+[GCC 13.3.0]
+PyTorch: 2.4.1+cu121
+Gymnasium: 1.1.1
+===== SLURM INFO =====
+Slurm Job ID: 30565
+Node: gu04
+Node list: gu04
+Partition: batch
+======================
+CUDA available: True
+GPU: NVIDIA A40
+A.L.E: Arcade Learning Environment (version 0.10.1+unknown)
+[Powered by Stella]
+train_env: Box(0, 255, (4, 84, 84), uint8) Discrete(9)
+2025-12-04T07:32:55.215
+log_pacman.csv created
+Running 10000 Training episodes
+Reinforcement Learning Status:
+	Completed 100 training episodes
+	Average Rewards over all training: 347.00
+	Average Rewards for last 100 episodes: 347.00
+	Average Length  for last 100 episodes: 521.20
+	Average Time per episode (last 100): 1.7226 seconds
+------------------------------------------------------------
+qnet saved with best last-100 avg reward = 347.00
+Reinforcement Learning Status:
+	Completed 200 training episodes
+	Average Rewards over all training: 435.55
+	Average Rewards for last 100 episodes: 524.10
+	Average Length  for last 100 episodes: 560.36
+	Average Time per episode (last 100): 1.9307 seconds
+------------------------------------------------------------
+qnet saved with best last-100 avg reward = 524.10
+Reinforcement Learning Status:
+	Completed 300 training episodes
+	Average Rewards over all training: 494.93
+	Average Rewards for last 100 episodes: 613.70
+	Average Length  for last 100 episodes: 571.46
+	Average Time per episode (last 100): 2.0049 seconds
+------------------------------------------------------------
+qnet saved with best last-100 avg reward = 613.70
+Reinforcement Learning Status:
+	Completed 400 training episodes
+	Average Rewards over all training: 528.92
+	Average Rewards for last 100 episodes: 630.90
+	Average Length  for last 100 episodes: 586.84
+	Average Time per episode (last 100): 2.0599 seconds
+------------------------------------------------------------
+qnet saved with best last-100 avg reward = 630.90
+Reinforcement Learning Status:
+	Completed 500 training episodes
+	Average Rewards over all training: 560.56
+	Average Rewards for last 100 episodes: 687.10
+	Average Length  for last 100 episodes: 601.66
+	Average Time per episode (last 100): 2.1137 seconds
+------------------------------------------------------------
+qnet saved with best last-100 avg reward = 687.10
+Reinforcement Learning Status:
+	Completed 600 training episodes
+	Average Rewards over all training: 575.88
+	Average Rewards for last 100 episodes: 652.50
+	Average Length  for last 100 episodes: 591.22
+	Average Time per episode (last 100): 2.0698 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 700 training episodes
+	Average Rewards over all training: 597.13
+	Average Rewards for last 100 episodes: 724.60
+	Average Length  for last 100 episodes: 614.70
+	Average Time per episode (last 100): 2.1542 seconds
+------------------------------------------------------------
+qnet saved with best last-100 avg reward = 724.60
+Reinforcement Learning Status:
+	Completed 800 training episodes
+	Average Rewards over all training: 598.45
+	Average Rewards for last 100 episodes: 607.70
+	Average Length  for last 100 episodes: 580.36
+	Average Time per episode (last 100): 2.0318 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 900 training episodes
+	Average Rewards over all training: 602.12
+	Average Rewards for last 100 episodes: 631.50
+	Average Length  for last 100 episodes: 576.96
+	Average Time per episode (last 100): 2.0153 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 1000 training episodes
+	Average Rewards over all training: 601.73
+	Average Rewards for last 100 episodes: 598.20
+	Average Length  for last 100 episodes: 584.06
+	Average Time per episode (last 100): 2.0403 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 1100 training episodes
+	Average Rewards over all training: 604.39
+	Average Rewards for last 100 episodes: 631.00
+	Average Length  for last 100 episodes: 587.12
+	Average Time per episode (last 100): 2.0536 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 1200 training episodes
+	Average Rewards over all training: 602.03
+	Average Rewards for last 100 episodes: 576.10
+	Average Length  for last 100 episodes: 589.48
+	Average Time per episode (last 100): 2.0539 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 1300 training episodes
+	Average Rewards over all training: 594.32
+	Average Rewards for last 100 episodes: 501.80
+	Average Length  for last 100 episodes: 588.30
+	Average Time per episode (last 100): 2.0479 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 1400 training episodes
+	Average Rewards over all training: 586.94
+	Average Rewards for last 100 episodes: 491.00
+	Average Length  for last 100 episodes: 564.00
+	Average Time per episode (last 100): 1.9669 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 1500 training episodes
+	Average Rewards over all training: 570.87
+	Average Rewards for last 100 episodes: 345.80
+	Average Length  for last 100 episodes: 585.92
+	Average Time per episode (last 100): 2.0398 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 1600 training episodes
+	Average Rewards over all training: 565.98
+	Average Rewards for last 100 episodes: 492.60
+	Average Length  for last 100 episodes: 564.76
+	Average Time per episode (last 100): 1.9708 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 1700 training episodes
+	Average Rewards over all training: 554.94
+	Average Rewards for last 100 episodes: 378.30
+	Average Length  for last 100 episodes: 498.78
+	Average Time per episode (last 100): 1.7407 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 1800 training episodes
+	Average Rewards over all training: 542.44
+	Average Rewards for last 100 episodes: 330.00
+	Average Length  for last 100 episodes: 484.78
+	Average Time per episode (last 100): 1.6938 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 1900 training episodes
+	Average Rewards over all training: 540.74
+	Average Rewards for last 100 episodes: 510.10
+	Average Length  for last 100 episodes: 562.56
+	Average Time per episode (last 100): 1.9653 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 2000 training episodes
+	Average Rewards over all training: 539.41
+	Average Rewards for last 100 episodes: 514.30
+	Average Length  for last 100 episodes: 565.54
+	Average Time per episode (last 100): 1.9728 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 2100 training episodes
+	Average Rewards over all training: 537.15
+	Average Rewards for last 100 episodes: 491.90
+	Average Length  for last 100 episodes: 589.26
+	Average Time per episode (last 100): 2.0602 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 2200 training episodes
+	Average Rewards over all training: 537.32
+	Average Rewards for last 100 episodes: 540.90
+	Average Length  for last 100 episodes: 635.20
+	Average Time per episode (last 100): 2.2171 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 2300 training episodes
+	Average Rewards over all training: 536.53
+	Average Rewards for last 100 episodes: 519.00
+	Average Length  for last 100 episodes: 650.14
+	Average Time per episode (last 100): 2.2745 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 2400 training episodes
+	Average Rewards over all training: 534.62
+	Average Rewards for last 100 episodes: 490.90
+	Average Length  for last 100 episodes: 649.48
+	Average Time per episode (last 100): 2.2727 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 2500 training episodes
+	Average Rewards over all training: 535.38
+	Average Rewards for last 100 episodes: 553.60
+	Average Length  for last 100 episodes: 649.24
+	Average Time per episode (last 100): 2.2747 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 2600 training episodes
+	Average Rewards over all training: 536.35
+	Average Rewards for last 100 episodes: 560.60
+	Average Length  for last 100 episodes: 604.82
+	Average Time per episode (last 100): 2.1158 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 2700 training episodes
+	Average Rewards over all training: 538.45
+	Average Rewards for last 100 episodes: 593.00
+	Average Length  for last 100 episodes: 671.26
+	Average Time per episode (last 100): 2.3445 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 2800 training episodes
+	Average Rewards over all training: 536.81
+	Average Rewards for last 100 episodes: 492.50
+	Average Length  for last 100 episodes: 602.46
+	Average Time per episode (last 100): 2.1076 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 2900 training episodes
+	Average Rewards over all training: 535.42
+	Average Rewards for last 100 episodes: 496.40
+	Average Length  for last 100 episodes: 580.94
+	Average Time per episode (last 100): 2.0334 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 3000 training episodes
+	Average Rewards over all training: 530.39
+	Average Rewards for last 100 episodes: 384.60
+	Average Length  for last 100 episodes: 539.46
+	Average Time per episode (last 100): 1.8881 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 3100 training episodes
+	Average Rewards over all training: 522.12
+	Average Rewards for last 100 episodes: 274.00
+	Average Length  for last 100 episodes: 468.10
+	Average Time per episode (last 100): 1.6356 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 3200 training episodes
+	Average Rewards over all training: 517.69
+	Average Rewards for last 100 episodes: 380.30
+	Average Length  for last 100 episodes: 540.36
+	Average Time per episode (last 100): 1.8842 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 3300 training episodes
+	Average Rewards over all training: 513.48
+	Average Rewards for last 100 episodes: 378.90
+	Average Length  for last 100 episodes: 577.96
+	Average Time per episode (last 100): 2.0110 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 3400 training episodes
+	Average Rewards over all training: 509.91
+	Average Rewards for last 100 episodes: 391.90
+	Average Length  for last 100 episodes: 601.88
+	Average Time per episode (last 100): 2.0968 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 3500 training episodes
+	Average Rewards over all training: 507.37
+	Average Rewards for last 100 episodes: 421.10
+	Average Length  for last 100 episodes: 621.08
+	Average Time per episode (last 100): 2.1650 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 3600 training episodes
+	Average Rewards over all training: 507.56
+	Average Rewards for last 100 episodes: 514.40
+	Average Length  for last 100 episodes: 635.68
+	Average Time per episode (last 100): 2.2136 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 3700 training episodes
+	Average Rewards over all training: 505.54
+	Average Rewards for last 100 episodes: 432.50
+	Average Length  for last 100 episodes: 633.82
+	Average Time per episode (last 100): 2.2071 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 3800 training episodes
+	Average Rewards over all training: 506.59
+	Average Rewards for last 100 episodes: 545.80
+	Average Length  for last 100 episodes: 625.54
+	Average Time per episode (last 100): 2.1778 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 3900 training episodes
+	Average Rewards over all training: 506.88
+	Average Rewards for last 100 episodes: 517.60
+	Average Length  for last 100 episodes: 604.82
+	Average Time per episode (last 100): 2.1049 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 4000 training episodes
+	Average Rewards over all training: 508.04
+	Average Rewards for last 100 episodes: 553.40
+	Average Length  for last 100 episodes: 672.54
+	Average Time per episode (last 100): 2.3425 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 4100 training episodes
+	Average Rewards over all training: 510.05
+	Average Rewards for last 100 episodes: 590.40
+	Average Length  for last 100 episodes: 680.84
+	Average Time per episode (last 100): 2.3741 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 4200 training episodes
+	Average Rewards over all training: 509.28
+	Average Rewards for last 100 episodes: 477.60
+	Average Length  for last 100 episodes: 654.84
+	Average Time per episode (last 100): 2.2748 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 4300 training episodes
+	Average Rewards over all training: 508.66
+	Average Rewards for last 100 episodes: 482.70
+	Average Length  for last 100 episodes: 627.10
+	Average Time per episode (last 100): 2.1785 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 4400 training episodes
+	Average Rewards over all training: 508.79
+	Average Rewards for last 100 episodes: 514.50
+	Average Length  for last 100 episodes: 664.30
+	Average Time per episode (last 100): 2.3123 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 4500 training episodes
+	Average Rewards over all training: 509.01
+	Average Rewards for last 100 episodes: 518.80
+	Average Length  for last 100 episodes: 642.70
+	Average Time per episode (last 100): 2.2380 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 4600 training episodes
+	Average Rewards over all training: 510.33
+	Average Rewards for last 100 episodes: 569.70
+	Average Length  for last 100 episodes: 598.30
+	Average Time per episode (last 100): 2.0855 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 4700 training episodes
+	Average Rewards over all training: 510.94
+	Average Rewards for last 100 episodes: 538.70
+	Average Length  for last 100 episodes: 647.44
+	Average Time per episode (last 100): 2.2563 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 4800 training episodes
+	Average Rewards over all training: 509.78
+	Average Rewards for last 100 episodes: 455.30
+	Average Length  for last 100 episodes: 622.98
+	Average Time per episode (last 100): 2.1756 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 4900 training episodes
+	Average Rewards over all training: 509.31
+	Average Rewards for last 100 episodes: 486.70
+	Average Length  for last 100 episodes: 621.58
+	Average Time per episode (last 100): 2.1610 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 5000 training episodes
+	Average Rewards over all training: 506.69
+	Average Rewards for last 100 episodes: 378.70
+	Average Length  for last 100 episodes: 577.38
+	Average Time per episode (last 100): 2.0180 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 5100 training episodes
+	Average Rewards over all training: 503.70
+	Average Rewards for last 100 episodes: 354.00
+	Average Length  for last 100 episodes: 542.58
+	Average Time per episode (last 100): 1.8943 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 5200 training episodes
+	Average Rewards over all training: 499.45
+	Average Rewards for last 100 episodes: 282.80
+	Average Length  for last 100 episodes: 487.90
+	Average Time per episode (last 100): 1.7055 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 5300 training episodes
+	Average Rewards over all training: 495.52
+	Average Rewards for last 100 episodes: 290.90
+	Average Length  for last 100 episodes: 491.34
+	Average Time per episode (last 100): 1.7212 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 5400 training episodes
+	Average Rewards over all training: 491.91
+	Average Rewards for last 100 episodes: 300.70
+	Average Length  for last 100 episodes: 484.90
+	Average Time per episode (last 100): 1.6968 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 5500 training episodes
+	Average Rewards over all training: 489.30
+	Average Rewards for last 100 episodes: 348.30
+	Average Length  for last 100 episodes: 534.96
+	Average Time per episode (last 100): 1.8640 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 5600 training episodes
+	Average Rewards over all training: 485.96
+	Average Rewards for last 100 episodes: 302.60
+	Average Length  for last 100 episodes: 467.50
+	Average Time per episode (last 100): 1.6341 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 5700 training episodes
+	Average Rewards over all training: 482.89
+	Average Rewards for last 100 episodes: 310.60
+	Average Length  for last 100 episodes: 465.00
+	Average Time per episode (last 100): 1.6321 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 5800 training episodes
+	Average Rewards over all training: 482.02
+	Average Rewards for last 100 episodes: 432.30
+	Average Length  for last 100 episodes: 571.32
+	Average Time per episode (last 100): 1.9998 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 5900 training episodes
+	Average Rewards over all training: 480.52
+	Average Rewards for last 100 episodes: 394.00
+	Average Length  for last 100 episodes: 571.82
+	Average Time per episode (last 100): 1.9966 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 6000 training episodes
+	Average Rewards over all training: 478.37
+	Average Rewards for last 100 episodes: 351.10
+	Average Length  for last 100 episodes: 539.82
+	Average Time per episode (last 100): 1.8860 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 6100 training episodes
+	Average Rewards over all training: 477.87
+	Average Rewards for last 100 episodes: 447.90
+	Average Length  for last 100 episodes: 541.74
+	Average Time per episode (last 100): 1.8912 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 6200 training episodes
+	Average Rewards over all training: 477.12
+	Average Rewards for last 100 episodes: 431.70
+	Average Length  for last 100 episodes: 506.12
+	Average Time per episode (last 100): 1.7638 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 6300 training episodes
+	Average Rewards over all training: 477.37
+	Average Rewards for last 100 episodes: 492.50
+	Average Length  for last 100 episodes: 530.74
+	Average Time per episode (last 100): 1.8540 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 6400 training episodes
+	Average Rewards over all training: 478.09
+	Average Rewards for last 100 episodes: 523.60
+	Average Length  for last 100 episodes: 545.94
+	Average Time per episode (last 100): 1.9036 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 6500 training episodes
+	Average Rewards over all training: 475.78
+	Average Rewards for last 100 episodes: 328.00
+	Average Length  for last 100 episodes: 523.40
+	Average Time per episode (last 100): 1.8237 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 6600 training episodes
+	Average Rewards over all training: 473.16
+	Average Rewards for last 100 episodes: 302.60
+	Average Length  for last 100 episodes: 480.62
+	Average Time per episode (last 100): 1.6762 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 6700 training episodes
+	Average Rewards over all training: 470.80
+	Average Rewards for last 100 episodes: 315.00
+	Average Length  for last 100 episodes: 483.40
+	Average Time per episode (last 100): 1.6890 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 6800 training episodes
+	Average Rewards over all training: 469.95
+	Average Rewards for last 100 episodes: 413.40
+	Average Length  for last 100 episodes: 530.80
+	Average Time per episode (last 100): 1.8554 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 6900 training episodes
+	Average Rewards over all training: 469.96
+	Average Rewards for last 100 episodes: 470.50
+	Average Length  for last 100 episodes: 511.64
+	Average Time per episode (last 100): 1.7843 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 7000 training episodes
+	Average Rewards over all training: 470.51
+	Average Rewards for last 100 episodes: 508.80
+	Average Length  for last 100 episodes: 533.74
+	Average Time per episode (last 100): 1.8616 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 7100 training episodes
+	Average Rewards over all training: 470.36
+	Average Rewards for last 100 episodes: 459.40
+	Average Length  for last 100 episodes: 526.98
+	Average Time per episode (last 100): 1.8418 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 7200 training episodes
+	Average Rewards over all training: 468.68
+	Average Rewards for last 100 episodes: 349.80
+	Average Length  for last 100 episodes: 492.50
+	Average Time per episode (last 100): 1.7249 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 7300 training episodes
+	Average Rewards over all training: 465.90
+	Average Rewards for last 100 episodes: 265.50
+	Average Length  for last 100 episodes: 466.44
+	Average Time per episode (last 100): 1.6293 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 7400 training episodes
+	Average Rewards over all training: 463.16
+	Average Rewards for last 100 episodes: 263.40
+	Average Length  for last 100 episodes: 472.44
+	Average Time per episode (last 100): 1.6490 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 7500 training episodes
+	Average Rewards over all training: 460.72
+	Average Rewards for last 100 episodes: 280.20
+	Average Length  for last 100 episodes: 495.46
+	Average Time per episode (last 100): 1.7323 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 7600 training episodes
+	Average Rewards over all training: 458.22
+	Average Rewards for last 100 episodes: 270.20
+	Average Length  for last 100 episodes: 490.28
+	Average Time per episode (last 100): 1.7134 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 7700 training episodes
+	Average Rewards over all training: 455.70
+	Average Rewards for last 100 episodes: 264.50
+	Average Length  for last 100 episodes: 463.64
+	Average Time per episode (last 100): 1.6237 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 7800 training episodes
+	Average Rewards over all training: 453.32
+	Average Rewards for last 100 episodes: 270.10
+	Average Length  for last 100 episodes: 488.30
+	Average Time per episode (last 100): 1.7069 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 7900 training episodes
+	Average Rewards over all training: 451.17
+	Average Rewards for last 100 episodes: 283.20
+	Average Length  for last 100 episodes: 490.52
+	Average Time per episode (last 100): 1.7169 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 8000 training episodes
+	Average Rewards over all training: 449.02
+	Average Rewards for last 100 episodes: 279.70
+	Average Length  for last 100 episodes: 494.62
+	Average Time per episode (last 100): 1.7320 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 8100 training episodes
+	Average Rewards over all training: 447.25
+	Average Rewards for last 100 episodes: 305.30
+	Average Length  for last 100 episodes: 480.36
+	Average Time per episode (last 100): 1.6800 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 8200 training episodes
+	Average Rewards over all training: 448.20
+	Average Rewards for last 100 episodes: 524.90
+	Average Length  for last 100 episodes: 589.34
+	Average Time per episode (last 100): 2.0618 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 8300 training episodes
+	Average Rewards over all training: 448.08
+	Average Rewards for last 100 episodes: 438.20
+	Average Length  for last 100 episodes: 581.60
+	Average Time per episode (last 100): 2.0334 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 8400 training episodes
+	Average Rewards over all training: 446.11
+	Average Rewards for last 100 episodes: 283.10
+	Average Length  for last 100 episodes: 577.34
+	Average Time per episode (last 100): 2.0249 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 8500 training episodes
+	Average Rewards over all training: 444.71
+	Average Rewards for last 100 episodes: 327.20
+	Average Length  for last 100 episodes: 590.34
+	Average Time per episode (last 100): 2.0686 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 8600 training episodes
+	Average Rewards over all training: 442.84
+	Average Rewards for last 100 episodes: 283.70
+	Average Length  for last 100 episodes: 581.50
+	Average Time per episode (last 100): 2.0279 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 8700 training episodes
+	Average Rewards over all training: 441.57
+	Average Rewards for last 100 episodes: 332.20
+	Average Length  for last 100 episodes: 533.50
+	Average Time per episode (last 100): 1.8607 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 8800 training episodes
+	Average Rewards over all training: 439.75
+	Average Rewards for last 100 episodes: 281.20
+	Average Length  for last 100 episodes: 474.70
+	Average Time per episode (last 100): 1.6565 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 8900 training episodes
+	Average Rewards over all training: 437.84
+	Average Rewards for last 100 episodes: 270.40
+	Average Length  for last 100 episodes: 486.80
+	Average Time per episode (last 100): 1.6972 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 9000 training episodes
+	Average Rewards over all training: 435.95
+	Average Rewards for last 100 episodes: 267.20
+	Average Length  for last 100 episodes: 484.96
+	Average Time per episode (last 100): 1.6923 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 9100 training episodes
+	Average Rewards over all training: 434.27
+	Average Rewards for last 100 episodes: 283.00
+	Average Length  for last 100 episodes: 497.16
+	Average Time per episode (last 100): 1.7352 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 9200 training episodes
+	Average Rewards over all training: 432.55
+	Average Rewards for last 100 episodes: 276.10
+	Average Length  for last 100 episodes: 497.56
+	Average Time per episode (last 100): 1.7347 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 9300 training episodes
+	Average Rewards over all training: 430.76
+	Average Rewards for last 100 episodes: 265.80
+	Average Length  for last 100 episodes: 474.12
+	Average Time per episode (last 100): 1.6544 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 9400 training episodes
+	Average Rewards over all training: 428.90
+	Average Rewards for last 100 episodes: 256.50
+	Average Length  for last 100 episodes: 496.28
+	Average Time per episode (last 100): 1.7353 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 9500 training episodes
+	Average Rewards over all training: 427.13
+	Average Rewards for last 100 episodes: 260.50
+	Average Length  for last 100 episodes: 478.34
+	Average Time per episode (last 100): 1.6735 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 9600 training episodes
+	Average Rewards over all training: 425.65
+	Average Rewards for last 100 episodes: 285.50
+	Average Length  for last 100 episodes: 487.16
+	Average Time per episode (last 100): 1.7050 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 9700 training episodes
+	Average Rewards over all training: 424.12
+	Average Rewards for last 100 episodes: 276.40
+	Average Length  for last 100 episodes: 480.02
+	Average Time per episode (last 100): 1.6793 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 9800 training episodes
+	Average Rewards over all training: 422.43
+	Average Rewards for last 100 episodes: 258.60
+	Average Length  for last 100 episodes: 490.02
+	Average Time per episode (last 100): 1.7123 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 9900 training episodes
+	Average Rewards over all training: 421.02
+	Average Rewards for last 100 episodes: 283.30
+	Average Length  for last 100 episodes: 495.22
+	Average Time per episode (last 100): 1.7369 seconds
+------------------------------------------------------------
+Reinforcement Learning Status:
+	Completed 10000 training episodes
+	Average Rewards over all training: 419.56
+	Average Rewards for last 100 episodes: 275.00
+	Average Length  for last 100 episodes: 479.46
+	Average Time per episode (last 100): 1.6790 seconds
+------------------------------------------------------------
+loading qnet_best.pt
+Running 50 Testing episodes
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+[Testing] return: 90.0, steps: 503
+==== SLURM job finished at Thu Dec  4 12:56:46 PM EST 2025 ====
